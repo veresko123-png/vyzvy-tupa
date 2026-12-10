@@ -18,6 +18,8 @@ Server ITMS21+ neprijíma spojenia z GitHubu. Aspoň raz za tri dni preto treba 
 powershell -ExecutionPolicy Bypass -File D:\AI\Grant\obnovit.ps1
 ```
 
+Na tomto počítači to robí úloha Windows `Vyzvy Tupa - obnova` denne o 9:00 (po zapnutí ju dobehne). Záznam posledného behu je v `obnovit.log`.
+
 Ostatné zdroje obnovuje GitHub sám každý deň.
 
 ## Nasadenie na GitHub
