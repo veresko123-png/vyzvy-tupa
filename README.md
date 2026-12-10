@@ -10,9 +10,19 @@ python -m vyzvy
 
 Výsledok je v `site/index.html`.
 
+## Eurofondy sa obnovujú z počítača
+
+Server ITMS21+ neprijíma spojenia z GitHubu. Aspoň raz za tri dni preto treba spustiť:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File D:\AI\Grant\obnovit.ps1
+```
+
+Ostatné zdroje obnovuje GitHub sám každý deň.
+
 ## Nasadenie na GitHub
 
-1. Vytvorte verejný repozitár a nahrajte doň tento priečinok (bez `site/` a `state.json`).
+1. Vytvorte verejný repozitár a nahrajte doň tento priečinok (bez `site/`).
 2. V repozitári: Settings → Pages → Source: **GitHub Actions**.
 3. Actions → Monitor výziev → Run workflow.
 
