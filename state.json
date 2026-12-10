@@ -860,7 +860,12 @@
    }
   ]
  },
- "fail": {},
+ "fail": {
+  "itms": {
+   "count": 1,
+   "date": "2026-12-10"
+  }
+ },
  "ratings": {
   "https://envirofond.sk/oblast-i-2026/": {
    "group": "mozno",
