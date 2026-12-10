@@ -860,12 +860,7 @@
    }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 1,
-   "date": "2026-12-10"
-  }
- },
+ "fail": {},
  "ratings": {
   "https://envirofond.sk/vody-vyzva-c-b1-2026/": {
    "group": "mozno",
@@ -1206,6 +1201,16 @@
    "group": "mozno",
    "topic": "Kultúra a pamiatky",
    "why": "Kultúra a umenie; podprogramy si overte vo výzve."
+  },
+  "https://envirofond.sk/oblast-i-2026/": {
+   "group": "ano",
+   "topic": "Životné prostredie",
+   "why": "Klimatická infraštruktúra (zeleň, hospodárenie s vodou) je vhodná aj pre malú obec."
+  },
+  "https://envirofond.sk/program-obnovy-dediny-2026/": {
+   "group": "ano",
+   "topic": "Cesty a verejný priestor",
+   "why": "Program obnovy dediny je priamo určený malým vidieckym obciam na obnovu verejných priestorov."
   }
  }
 }
