@@ -725,7 +725,7 @@
    {
     "id": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf",
     "source": "mvsr",
-    "title": "Výzva č. IV 2026 - Inštitút samosprávy (hasiči)",
+    "title": "Výzva č. IV 2026 - Inštitút samosprávy",
     "provider": "Ministerstvo vnútra SR",
     "url": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf",
     "deadline": null,
@@ -785,17 +785,6 @@
     "title": "2.5 Fyzická debarierizácia",
     "provider": "Ministerstvo kultúry SR",
     "url": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf",
-    "deadline": null,
-    "support": "",
-    "note": "termín overte",
-    "about": ""
-   },
-   {
-    "id": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
-    "source": "mksr",
-    "title": "2.5 Fyzická debarierizácia - dodatok č. 1",
-    "provider": "Ministerstvo kultúry SR",
-    "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
     "deadline": null,
     "support": "",
     "note": "termín overte",
@@ -871,12 +860,7 @@
    }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 1,
-   "date": "2026-12-10"
-  }
- },
+ "fail": {},
  "ratings": {
   "https://envirofond.sk/oblast-i-2026/": {
    "group": "mozno",
