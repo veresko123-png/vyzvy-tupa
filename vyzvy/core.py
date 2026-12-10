@@ -1,0 +1,107 @@
+from base64 import b64encode
+from dataclasses import dataclass
+from datetime import date
+from html import escape
+from pathlib import Path
+
+NEW_DAYS = 7
+WARN_AFTER = 3
+NAMES = {
+    "itms": "Eurofondy (ITMS21+)",
+    "mfsr": "Ministerstvo financií",
+    "envirofond": "Environmentálny fond",
+    "nsk": "Nitriansky samosprávny kraj",
+}
+ASSETS = Path(__file__).resolve().parent.parent / "assets"
+CSS = (ASSETS / "style.css").read_text(encoding="utf-8")
+ERB = "data:image/gif;base64," + b64encode((ASSETS / "erb.gif").read_bytes()).decode()
+SOON_DAYS = 30
+
+
+@dataclass
+class Call:
+    id: str
+    source: str
+    title: str
+    provider: str
+    url: str
+    deadline: date | None = None
+    support: str = ""
+    note: str = ""
+
+
+def visible(calls, today):
+    ids, titles, out = set(), {}, []
+    for c in calls:
+        if c.id in ids or (c.deadline and c.deadline < today):
+            continue
+        key = (c.title.casefold(), c.deadline)
+        if c.deadline and titles.setdefault(key, c.source) != c.source:
+            continue
+        ids.add(c.id)
+        out.append(c)
+    return out
+
+
+def days_left(n):
+    if n == 0:
+        return "končí dnes"
+    return f"ešte {n} {'deň' if n == 1 else 'dni' if n < 5 else 'dní'}"
+
+
+def _is_new(c, seen, start, today):
+    first = seen.get(c.id, today.isoformat())
+    return first > start and (today - date.fromisoformat(first)).days < NEW_DAYS
+
+
+def _card(c, seen, start, today):
+    badge = '<span class="new">NOVÉ</span>' if _is_new(c, seen, start, today) else ""
+    when = ""
+    if c.deadline:
+        d, left = c.deadline, (c.deadline - today).days
+        soon = " soon" if left <= SOON_DAYS else ""
+        when = (f'<div class="when{soon}"><b>{d.day}. {d.month}. {d.year}</b>'
+                f"<span>{days_left(left)}</span></div>")
+    chips = "".join(f'<span class="chip">{escape(x)}</span>' for x in (c.support, c.note) if x)
+    return (f'<li class="card"><div class="body"><div class="tags">{badge}'
+            f'<span class="src src-{escape(c.source)}">{escape(NAMES.get(c.source, c.source))}</span></div>'
+            f'<h3><a href="{escape(c.url)}" rel="noopener">{escape(c.title)}</a></h3>'
+            f'<p>{escape(c.provider)}</p><div class="tags">{chips}</div></div>{when}</li>')
+
+
+def page(calls, seen, start, today, warnings):
+    dated = sorted((c for c in calls if c.deadline), key=lambda c: c.deadline)
+    undated = sorted((c for c in calls if not c.deadline),
+                     key=lambda c: seen.get(c.id, ""), reverse=True)
+    sections = "".join(
+        f'<section><h2>{title} <span>{len(items)}</span></h2>'
+        f"<ul>{''.join(_card(c, seen, start, today) for c in items)}</ul></section>"
+        for title, items in (("Výzvy s termínom", dated), ("Bez uvedeného termínu, overte vo výzve", undated))
+        if items)
+    warn = "".join(
+        f'<p class="warn">Zdroj {escape(NAMES.get(s, s))} nefunguje, jeho výzvy môžu byť neaktuálne.</p>'
+        for s in warnings)
+    stats = "".join(
+        f"<div><b>{number}</b><span>{label}</span></div>" for number, label in (
+            (len(calls), "otvorených výziev"),
+            (sum((c.deadline - today).days <= SOON_DAYS for c in dated), "končí do 30 dní"),
+            (sum(_is_new(c, seen, start, today) for c in calls), "nových za týždeň")))
+    return f"""<!doctype html>
+<html lang="sk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Výzvy pre obec Tupá</title>
+<link rel="icon" href="{ERB}">
+<style>{CSS}</style></head><body>
+<header><div class="wrap">
+<div class="brand"><span class="erb"><img src="{ERB}" alt="Erb obce Tupá" width="64" height="74"></span>
+<div><h1>Výzvy pre obec Tupá</h1>
+<p>Aktualizované {today.day}. {today.month}. {today.year}</p></div></div>
+<div class="stats">{stats}</div>
+</div></header>
+<main class="wrap">
+{warn}{sections}
+</main>
+<footer class="wrap">Oprávnenosť a podmienky si vždy overte vo výzve.</footer>
+</body></html>
+"""
