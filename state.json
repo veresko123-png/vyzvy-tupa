@@ -53,7 +53,24 @@
   "PSK-MD-002-2024-ITI-EFRR": "2026-12-10",
   "PRH-MPRV-006-2026-DV-ENRAF": "2026-12-10",
   "PRH-MPRV-005-2026-DV-ENRAF": "2026-12-10",
-  "PRH-MPRV-004-2025-DV-ENRAF": "2026-12-10"
+  "PRH-MPRV-004-2025-DV-ENRAF": "2026-12-10",
+  "https://mirri.gov.sk/wp-content/uploads/2026/11/Vyzva-c.-1_2026_SRR_v-zneni-Zmeny-c.-1-Milion-pre-male-obce.pdf": "2026-12-10",
+  "https://www.minv.sk/swift_data/source/images/vyzva-scp-2026.pdf": "2026-12-10",
+  "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva2.pdf": "2026-12-10",
+  "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva3.pdf": "2026-12-10",
+  "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M61ETSJRP6DFHPZJT7630Z5H.pdf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M61FPHAXPK1R1HZBDXKZ3R67.pdf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M61FS560JQPS25ASWVZ5Q4EF.pdf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M61FQE9GNF9ANN96E6P5RPNA.pdf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf": "2026-12-10",
+  "https://www.culture.gov.sk/storage/library/documents/01M61FRBQ488EZDZJTD61EGBVP.pdf": "2026-12-10",
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-1-2027/": "2026-12-10",
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-2-2027/": "2026-12-10",
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/": "2026-12-10",
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/": "2026-12-10",
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/": "2026-12-10"
  },
  "calls": {
   "mfsr": [
@@ -65,7 +82,8 @@
     "url": "https://www.mfsr.sk/sk/financie/dotacie/moznosti-podpory/na-zaklade-vyzvy-poskytnutie-dotacie/-2-dotacia-individualne-potreby-obci/",
     "deadline": "2026-03-31",
     "support": "spoluúčasť 5 %",
-    "note": ""
+    "note": "",
+    "about": ""
    }
   ],
   "envirofond": [
@@ -77,7 +95,8 @@
     "url": "https://envirofond.sk/oblast-i-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/program-obnovy-dediny-2026/",
@@ -87,7 +106,8 @@
     "url": "https://envirofond.sk/program-obnovy-dediny-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/vody-vyzva-c-b1-2026/",
@@ -97,7 +117,8 @@
     "url": "https://envirofond.sk/vody-vyzva-c-b1-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/zvysovanie-energetickej-ucinnosti-l-2026/",
@@ -107,7 +128,8 @@
     "url": "https://envirofond.sk/zvysovanie-energetickej-ucinnosti-l-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/odpady-2026/",
@@ -117,7 +139,8 @@
     "url": "https://envirofond.sk/odpady-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/environmentalna-vychova-vzdelavanie-a-propagacia-2026/",
@@ -127,7 +150,8 @@
     "url": "https://envirofond.sk/environmentalna-vychova-vzdelavanie-a-propagacia-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/",
@@ -137,7 +161,8 @@
     "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/",
@@ -147,7 +172,8 @@
     "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/",
@@ -157,7 +183,8 @@
     "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    },
    {
     "id": "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/",
@@ -167,7 +194,8 @@
     "url": "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    }
   ],
   "nsk": [
@@ -179,7 +207,8 @@
     "url": "https://www.unsk.sk/zobraz/obsah/86013",
     "deadline": null,
     "support": "",
-    "note": "oprávnenosť overte"
+    "note": "oprávnenosť overte",
+    "about": ""
    }
   ],
   "itms": [
@@ -191,7 +220,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3793",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je podpora poskytovania miestnych občianskych a podporných služieb zameraných na zvýšenie občianskej zodpovednosti a zlepšenie občianskeho spolunažívania v obciach s prítomnosťou MRK. Súčasťou podpory je aj rozvoj vzdelávania, zamestnanosti a zamestnateľnosti členov Miestnych občianskych a podporných služieb (ďalej aj „MOPS“ alebo „MOaPS“) s cieľom ich dlhodobého uplatnenia na trhu práce. Výzva nadväzuje na úspešne realizované projekty ,,Miestne občianske a poriadkové služby“ v obciach s prítomnosťou MRK, ktoré boli financované v programovom období 2014-2020 z operačného programu Ľudské zdroje (prioritná os 5 zameraná na integráciu MRK) ako aj na predchádzajúce výzvy Programu Sl Právna forma žiadateľa: Obec (obecný úrad), mesto (mestský úrad), mestská časť v prípade mesta Bratislava a mesta Košice (miestny úrad)\" Oprávneným žiadateľom sú obce [1] s prítomnosťou MRK uvedené v Atlase rómskych komunít [2] . Ďalšie podmienky oprávnenosti žiadateľa: žiadateľ ( obec) má podiel obyvateľov MRK minimálne 40 % a zároveň má minimálne 150 obyvateľov MRK alebo žiadateľ (obec) má do 39,99 % obyvateľov MRK a zároveň minimálne 500 obyvateľov MRK. Počet obyvateľov MRK sa posudzuje na celkovom počte obyvateľov obce ako žiadateľa v rámci celého jej katastrálneho územia. Nie je možné k počtu obyvateľov MRK v rámci katastrálneho územia žiadateľa prirátať obyvateľov MRK patriacich ku kat Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriam"
    },
    {
     "id": "PSK-UV-015-2026-DV-EFRR",
@@ -201,7 +231,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3794",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je zlepšiť podmienky bývania pre obyvateľov obcí z Atlasu rómskych komunít 2019 a jeho následných ekvivalentov [1] (ďalej aj „ARK 2019“), najmä pre obyvateľov osídlení marginalizovaných rómskych komunít (ďalej len „MRK“) prostredníctvom výstavby a rekonštrukcie dostupného bývania. V dôsledku aktivít tejto výzvy: sa umožní komplexný rozvoj obce a osídlenia s prítomnosťou MRK prostredníctvom investícií z EFRR a aktivít z ESF+; domácnostiam MRK sa zlepšia štandardy hygieny bývania. [1] Ekvivalent vydaný Úradom splnomocnenca vlády SR pre rómske komunity Právna forma žiadateľa: Obec (obecný úrad), mesto (mestský úrad), mestská časť v prípade mesta Košice (miestny úrad) Oprávneným žiadateľom sú obce s prítomnosťou MRK [1] , ktoré sú uvedené v ARK 2019 [2] resp. kombinácii aktuálneho ARK 2019 a jeho následných ekvivalentov [3] . Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. [1] Obcou sa rozumie aj mesto. Pre účely tejto výzvy sa pod pojmom obec, v prípade mesta Košice, rozumejú aj jednotlivé mestské časti, ktoré majú vlastné katastrálne územie v rozsahu zverenom zákonom č. 401/1990 Zb. o meste Košice v znení neskorších predpi Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) v zmysle článku 137 nariadenia Európskeho parlamentu a Rady (EÚ, Euratom) 2024/2509 z 23. septembra 2024 o rozpočtových pravidlách , ktoré sa vzťahujú na všeobecný rozpočet Únie. Informácia pre žiadateľov o databáze EDES je zverejnená na webovom sídle www.olaf.vlada.gov.sk: 7833_informacia-pre-ziadatelov-o-nenavratny-financny-prispevok.pdf (gov.sk) . Voči žiadateľovi nesmie byť vykonávaná exekúcia [1] podľa Exekučného poriadku [2] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v predloženej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo Žiadateľ preukáže, že obec, na ktorej území sa projekt fyzicky realizuje, má v čase predloženia ŽoNFP schválený program rozvoja obce a príslušný územný plán obce v súlade s ustanovením § 8 ods. 6 / § 8a ods. 7 zákona o podpore regionálneho rozvoja [1] . [1] Zákon č. 539/2008 Z. z. o podpore regionálneho rozvoja v znení neskorších predpisov. Program rozvoja obce bol v súlade so zákonom č. 539/2008 Z. z. účinným do 1.1.2015 uvádzaný pod zákonným názvom ako program hospodárskeho rozvoja a sociálneho rozvoja obce. Žiadateľ nesmie v súlade s čl. 63 ods. 6 NSU ukončiť fyzickú realizáciu všetkých hlavných aktivít projektu, t. j. plne zrealizovať všetky hlavné aktivity projektu pred predložením ŽoNFP poskytovateľovi. Realizácia hlavnej aktivity projektu sa považuje za ukončenú v kalendárny deň, kedy žiadateľ kumulatívne splní nižšie uvedené podmienky: fyzicky zrealizoval hlavnú aktivitu projektu predmet projektu bol riadne dodaný a žiadateľ ho prevzal a ak to vyplýva z charakteru plnenia, aj ho uviedol do užívania."
    },
    {
     "id": "PSK-SIEA-008-2025-DV-EFRR",
@@ -211,7 +242,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3564",
     "deadline": "2026-12-18",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy."
    },
    {
     "id": "PSK-SIEA-007-2024-ITI-EFRR",
@@ -221,7 +253,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3633",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy."
    },
    {
     "id": "PSK-MZP-044-2026-DV-EFRR",
@@ -231,7 +264,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3816",
     "deadline": "2027-02-26",
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je podpora investičných projektov zameraných na budovanie centier opätovného použitia za účelom predchádzania vzniku odpadov a prechodu na obehové hospodárstvo . Projekt musí byť v súlade so Stratégiou odpadového hospodárstva Slovenskej republiky do roku 2035 , ostatnými právnymi predpismi a podmienkami tejto výzvy. Oprávneným miestom realizácie projektu je celé územie Slovenskej republiky. Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi subjekty zabezpečujúce výkon samosprávnych úloh [1] podľa § 4 ods. 3 písm. g) a h) zákona o obecnom zriadení; konkrétne: - krajské mesto, okresné mesto, obec [2] , - združenie obcí [3] , - príspevková organizácia obce, - rozpočtová organizácia obce, - právnická osoba oprávnená na podnikanie podľa § 2 ods. 2 Obchodného zákonníka [4] , ktorá je v 100 % vlastníctve obce/obcí, - nezisková organizácia poskytujúca všeobecne prospešné služby, ktorá je v 100 % vlastníctve obce/obcí, - združenie právnických osôb [5] , ktorého členmi sú výlučne obce, resp. subjekty v 100 % vlastníctve obce/obcí. Ak je osoba konajúca v mene oprávneného žiadateľa o Popis PPP Voči žiadateľovi nesmie byť vedené konkurzné konanie ani reštrukturalizačné konanie, žiadateľ nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii (t. j. v rámci danej výzvy sa PPP nevzťahuje na usporiada trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Popis PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . Podmienka sa nevzťahuje na subjekty uvedené v § 5, ods. 1 zákona o trestnej zodpovednosti právnických osôb (t. j. obce a ich rozpočtové a príspevkové organizácie Popis PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek pr Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ na overenie splnenia PPP využíva: - údaje v EDES , a to v jeho neverejnej časti dostupnej na webovom sídle ( https://ec.europa.eu/budget/edes/index_en.cfm ) . Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP v reálnom čase (v okamihu výkonu overenia). Ukončenie uplatniteľnosti PPP PPP musí trvať (byť naplnená) kontinuálne od j"
    },
    {
     "id": "PSK-MZP-042-2026-DV-EFRR",
@@ -241,7 +275,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3791",
     "deadline": "2026-12-31",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Cieľom výzvy je dosiahnuť a / alebo udržať priaznivý stav biotopov a druhov európskeho významu a predchádzať a zabrániť významne negatívnym ľudským zásahom do sústavy Natura 2000. Oprávnenou HAP je: realizácia opatrení vyplývajúcich zo schválených dokumentov starostlivosti, alebo zo schválených iných dokumentov manažmentu chránených území či druhov, a to prostredníctvom nasledovných podaktivít: 1. A – realizácia komplexných projektov zo strany žiadateľa; 1. B – realizácia komplexných projektov zo strany užívateľa podľa schémy SVHZ; 1. C – realizácia individuálnych projektov zo strany žiadateľa podľa schémy podľa čl. 45. Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi (partneri nie sú oprávnení) : Pre HAP 1. A, HAP 1. B: odborná organizácia ochrany prírody podľa § 65a / § 65b zákona o ochrane prírody a krajiny [1] , prostredníctvom ktorej Ministerstvo životného prostredia SR zabezpečuje výkon štátnej ochrany prírody a krajiny, t. j. Štátna ochrana prírody SR a príslušné správy národných parkov. V rámci tejto výzvy sú oprávnenými žiadateľmi / partnermi : Pre HAP 1. C: podniky [2] v zmysle čl. 107 ods. 1 Zmluvy o fungovaní EÚ [3] , ktoré vykonávajú alebo plánujú vykonávať niektoré z oprávnených aktivít projektu definovaných touto výzvou, okrem štátnych príspevkových organizácií zriadených, resp. v zria Popis PPP Žiadateľ / partner nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ overuje splnenie tejto PPP priamo prostredníctvom informácií evidovaných v EDES, a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP PPP musí trvať (byť naplnená) kontinuálne od jej prvého overenia (splnenia), počas realizácie projektu, a Popis PPP Voči žiadateľovi / partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššie ako 1 %. Tento zákaz sa vzťahuje samostatne na pomernú časť NFP požadovanú žiadateľom a na pomernú časť NFP požadovanú partnerom / -mi (ak relevantné). Voči žiadateľovi / partnerovi tiež nesmie byť vedený výkon ro Popis PPP PPP je relevantná iba pre HAP 1. C. Voči žiadateľovi / partnerovi nesmie byť vedené konkurzné konanie ani reštrukturalizačné konanie, žiadateľ / partner nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa / partnera alebo zrušenie konkurzu pre nedostatok majetku žiadateľa / partnera. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkur poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Popis PPP PPP je relevantná iba pre HAP 1. C. Žiadateľ / partner, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . Podmienka sa vzťahuje aj na žiadateľa / partnera, na ktorého prešla trestná zo"
    },
    {
     "id": "PSK-MZP-038-2025-DV-KF",
@@ -251,7 +286,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3724",
     "deadline": "2026-12-31",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Výzva je zameraná najmä na odstraňovanie a spriechodnenie migračných bariér na vodných tokoch, opatrenia na zabezpečenie revitalizácie tokov, elimináciu narušenia pozdĺžnej kontinuity tokov a biotopov a zabezpečenie laterálnej spojitosti mokradí/inundácií s vodným tokom s cieľom zabezpečiť prirodzenú migráciu a šírenie pôvodných vodných druhov organizmov. Východiskom pre navrhované opatrenia je Vodný plán Slovenska, ako aj koncepčné dokumenty v oblasti ochrany biodiverzity, prírody a krajiny. V nadväznosti na oprávnené akcie opatrenia „Zabezpečenie kontinuity vodných tokov a ich revitalizácie za účelom podpory biodiverzity“ sú oprávnené nasledovné hlavné aktivity projektu (ďalej aj „HAP“): Z Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi/partnermi subjekty zabezpečujúce úlohy na úseku starostlivosti o zachovanie a rozvoj funkcií vodných tokov a/alebo na úseku ochrany prírody a krajiny vyplývajúce z príslušných právnych predpisov [1] ako svoje hlavné činnosti alebo subjekty, ktoré sa v súvislosti s podporovanými činnosťami nestávajú účastníkom hospodárskej súťaže, t. j. nie sú podnikmi [2] . Za splnenia vyššie uvedeného sú oprávnené nasledujúce subjekty: 1. štátne organizácie vykonávajúce správu vodných tokov [3] , a to: Slovenský vodohospodársky podnik, š. p., Správy národných parkov; 2. nájomcovia/vypožičiavatelia drobných vodných tokov alebo ich úsekov podľa vodného z Popis PPP Voči žiadateľovi/partnerovi nesmie byť vedené konkurzné konanie ani reštrukturalizačné konanie, žiadateľ/partner nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa/partnera alebo zrušenie konkurzu pre nedostatok majetku žiadateľa/partnera. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii. Forma preukázania s Popis PPP Žiadateľ/partner, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . Podmienka sa vzťahuje aj na žiadateľa / partnera, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa nevzťahuje na subjekty uvedené v § 5 zákona o trestnej zodpovednosti právnických osôb. Forma preuk Popis PPP Voči žiadateľovi/partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi/partnerovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná  Popis PPP Žiadateľ / partner nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ overuje splnenie tejto PPP priamo prostredníctvom informácií evidovaných v EDES a to v jeho neverejnej časti, ktorá je dostupná na https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP PPP musí trvať (byť naplnená) kontinuálne od jej prvého overenia (splnenia), počas realizácie projektu, ako aj "
    },
    {
     "id": "PSK-MZP-034-2025-DV- KF",
@@ -261,7 +297,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3688",
     "deadline": "2026-12-31",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Účelom výzvy je znížiť emisie znečisťujúcich látok do ovzdušia zo stacionárnych zdrojov znečisťovania ovzdušia v súlade so smernicou 2016/2284 [1] , smernicou 2008/50/ES [2] , Národným programom znižovania emisií SR a príslušnou národnou legislatívou, do ktorej boli smernice transponované. Výzva a podpora rešpektuje princíp „znečisťovateľ platí“, čo znamená, že podporované budú opatrenia zabezpečujúce ochranu životného prostredia: nad rámec noriem EÚ alebo na včasné prispôsobenie sa budúcim normám EÚ alebo na ochranu ovzdušia v prípade absencie noriem EÚ V rámci výzvy sú oprávnené nasledovné hlavné aktivity projektu: Znižovanie emisií Znižovanie prašnosti Cieľom výzvy je znížiť emisie do ovz Znenie PPP V rámci tejto výzvy sú oprávnenými žiadateľmi prevádzkovatelia zdroja znečisťovania ovzdušia [1] . Prevádzkovateľ zdroj znečistenia ovzdušia sa na účely výzvy považuje za podnik, teda subjekt, ktorý je: oprávnený na podnikanie podľa § 2 ods. 2 Obchodného zákonníka [2] , subjekt, ktorý sa stáva účastníkom hospodárskej súťaže - podnikom [3] a nespadá pod bod 1 vyššie Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulára ŽoNFP, tabuľka č. 1 – Identifikácia žiadateľ Znenie PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek p Znenie PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ na overenie splnenia PPP využíva: systém včasného odhaľovania rizika a vylúčenia (EDES) v jeho neverejnej časti ( https://ec.europa.eu/budget/edes/index_en.cfm ) Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP 16 v procese administratívneho overovania, v reálnom čase (v okamihu výkonu overenia). Ukončenie uplatniteľnosti PPP Znenie PPP Voči žiadateľovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ Znenie PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa nevzťahuje na subjekty uvedené v § 5 ods. 1 zákona o trestnej zodpovednosti právnických osôb. Forma preukázani"
    },
    {
     "id": "PSK-MZP-033-2025-DV-EFRR",
@@ -271,7 +308,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3691",
     "deadline": "2026-12-31",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Účelom výzvy je znížiť emisie znečisťujúcich látok do ovzdušia zo stacionárnych zdrojov znečisťovania ovzdušia v súlade so smernicou 2016/2284 [1] , smernicou 2008/50/ES [2] , Národným programom znižovania emisií SR a príslušnou národnou legislatívou, do ktorej boli smernice transponované. Výzva a podpora rešpektuje princíp „znečisťovateľ platí“, čo znamená, že podporované budú opatrenia zabezpečujúce ochranu životného prostredia: nad rámec noriem EÚ alebo na včasné prispôsobenie sa budúcim normám EÚ alebo na ochranu ovzdušia v prípade absencie noriem EÚ V rámci výzvy sú oprávnené nasledovné hlavné aktivity projektu: Znižovanie emisií Znižovanie prašnosti Cieľom výzvy je znížiť emisie do ovz Znenie PPP V rámci tejto výzvy sú oprávnenými žiadateľmi prevádzkovatelia zdroja znečisťovania ovzdušia [1] . Prevádzkovateľ zdroj znečistenia ovzdušia sa na účely výzvy považuje za podnik, teda subjekt, ktorý je: oprávnený na podnikanie podľa § 2 ods. 2 Obchodného zákonníka [2] , subjekt, ktorý sa stáva účastníkom hospodárskej súťaže - podnikom [3] a nespadá pod bod 1 vyššie Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulára ŽoNFP, tabuľka č. 1 – Identifikácia žiadateľ Znenie PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek p Znenie PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ na overenie splnenia PPP využíva: systém včasného odhaľovania rizika a vylúčenia (EDES) v jeho neverejnej časti ( https://ec.europa.eu/budget/edes/index_en.cfm ) Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP 17 v procese administratívneho overovania, v reálnom čase (v okamihu výkonu overenia). Ukončenie uplatniteľnosti PPP Znenie PPP Voči žiadateľovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ Znenie PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa nevzťahuje na subjekty uvedené v § 5 ods. 1 zákona o trestnej zodpovednosti právnických osôb. Forma preukázani"
    },
    {
     "id": "PSK-MZP-028-2024-ITI-EFRR",
@@ -281,7 +319,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3577",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je zameraná na podporu aktivít v oblasti prípravy odpadov na opätovné použitie , recyklácie biologicky rozložiteľných odpadov (ďalej len „BRO“) aeróbnym spôsobom a recykláciu stavebných odpadov . Cieľom výzvy je vybudovanie nových kapacít na prípravu odpadov na opätovné použitie, recykláciu BRO a stavebných odpadov v súlade s platným Programom odpadového hospodárstva SR [1] (ďalej len „POH“), čoho výsledkom bude zvýšenie množstva odpadov určených na opätovné použitie a množstva recyklovaných odpadov. Oprávneným miestom realizácie projektu podľa schémy štátnej pomoci a schémy minimálnej pomoci je celé územie Slovenskej republiky ( územie VÚC a UMR v zmysle IÚI) . Oprávneným miestom real Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi subjekty oprávnené na podnikanie, resp. subjekty, ktoré sa stávajú účastníkom hospodárskej súťaže (podniky [1] ), ktoré vykonávajú alebo plánujú vykonávať niektoré z oprávnených aktivít projektu definovaných touto výzvou; konkrétne: subjekty územnej samosprávy [2] , združenia fyzických alebo právnických osôb [3] , neziskové organizácie poskytujúce všeobecne prospešné služby [4] , fyzické osoby alebo právnické osoby (podľa § 2 ods. 2 Obchodného zákonníka [5] ) oprávnené na podnikanie v oblasti nakladania s iným ako nebezpečným odpadom. Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť ri Popis PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek pr Popis PPP Voči žiadateľovi nesmie byť vedené konkurzné konanie ani reštrukturalizačné konanie, žiadateľ nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii. Forma preukázania splnenia PPP zo strany žiadateľa Žiada trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Popis PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa  Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (ďalej len „EDES“) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ na overenie splnenia PPP využíva: - údaje v EDES , a to v jeho neverejnej časti dostupnej na webovom sídle ( https://ec.europa.eu/budget/edes/index_en.cfm ) . Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP v reálnom čase (v okamihu výkonu overenia). Ukončenie uplatniteľnosti PPP PPP musí trvať (byť naplnená) kont"
    },
    {
     "id": "PSK-MZP-023-2024-ITI-EFRR",
@@ -291,7 +330,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3535",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je zameraná na budovanie zberných dvorov a zefektívňovanie systémov zberu vytriedených komunálnych odpadov (ďalej len „KO“), ako aj rozširovanie systémov triedeného zberu o ďalšie zložky KO, za ktorých zber a nakladanie s nimi je, v súlade so zákonom č. 79/2015 Z. z. o odpadoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov (ďalej len „zákon o odpadoch“), zodpovedná obec a na ktoré sa nevzťahuje rozšírená zodpovednosť výrobcov podľa zákona o odpadoch a ktorým nie je biologicky rozložiteľný kuchynský odpad a reštauračný odpad od prevádzkovateľa kuchyne. Budovanie zberných dvorov, zefektívnenie systémov triedeného zberu odpadov, ako aj rozširovanie systémov triedené V rámci tejto výzvy sú oprávnenými žiadateľmi subjekty zabezpečujúce výkon samosprávnych úloh alebo subjekty, ktoré konajú ako verejné orgány vykonávajúce verejnú právomoc v oblasti zabezpečovania verejnoprospešných služieb zberu a nakladania s KO; konkrétne: obec , združenie obcí , príspevková organizácia obce , rozpočtová organizácia obce , právnická osoba oprávnená na podnikanie podľa § 2 ods. 2 Obchodného zákonníka, ktorá je v 100 % vlastníctve obce/obcí, ktorá je oprávnená na nakladanie s odpadom, nezisková organizácia poskytujúca všeobecne prospešné služby v oblasti tvorby a ochrany životného prostredia, ktorá je v 100 % vlastníctve obce/obcí, združenie právnických osôb , ktorého členm Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nep Popis PPP Voči žiadateľovi nesmie byť vedené konkurzné konanie ani reštrukturalizačné konanie, žiadateľ nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] . Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii (t. j. v rámci danej výzvy sa PPP nevzťahuje na usporiada trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Popis PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. P Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ overuje splnenie tejto PPP priamo prostredníctvom informácií evidovaných v EDES, ktorý je dostupný na https://ec.europa.eu/budget/edes/index_en.cfm . Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP v procese schvaľovania ŽoNFP (konanie o žiadosti podľa § 16 zákona o príspevkoch z fondov) v reálnom čase (v okamihu výkonu overe"
    },
    {
     "id": "PSK-MZP-022-2024-ITI-EFRR",
@@ -301,7 +341,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3537",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je zachovanie a obnova biodiverzity a ekosystémov mimo chránených území sústavy Natura 2000. Oprávnenou hlavnou aktivitou projektu je: podpora biologickej a krajinnej diverzity a ekosystémov mimo chránených území sústavy Natura 2000 aj prostredníctvom budovania prvkov zelenej a modrej infraštruktúry. V rámci hlavnej aktivity projektu je možné realizovať tieto oprávnené činnosti: ochrana, obnova a/alebo výsadba líniovej zelene za účelom podpory biodiverzity, ako forma biokoridorov (napr. stromoradie, alej, remízka) vrátane možnej výsadby kríkov; zlepšenie stavu biotopov a druhov prostredníctvom revitalizácie záhrad (s výnimkou botanických záhrad), parkov a lesoparkov , vrátane in Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi/partnermi: verejná správa: ústredné orgány štátnej správy (ministerstvá a ostatné ústredné orgány štátnej správy), štátne rozpočtové a štátne príspevkové organizácie, ostatné subjekty verejnej správy, obce a vyššie územné celky, rozpočtové organizácie a príspevkové organizácie zriadené obcou alebo vyšším územným celkom, združenia s výlučnou účasťou obcí, ktoré vznikli na základe zákona o obecnom zriadení (§ 20b až § 20f) alebo na základe Občianskeho zákonníka (§ 20f až § 21). V Registri organizácií vedenom Štatistickým registrom Slovenskej republiky musia mať takéto združenia zároveň v rámci druhu vlastníctva evidované „Vlastníctvo územ Popis PPP Voči žiadateľovi/partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akoko Popis PPP Žiadateľ/partner nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ overuje splnenie tejto PPP priamo prostredníctvom informácií evidovaných v EDES, ktorý je dostupný na https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP PPP musí trvať (byť naplnená) kontinuálne od jej prvého overenia (splnenia), počas realizácie projektu, ako aj počas obdobia udržateľnosti pro Popis PPP Voči žiadateľovi/partnerovi nesmie byť vedené konkurzné konanie ani reštrukturalizačné konanie, žiadateľ/partner nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. Podmienka sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii [1] Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa/partnera alebo zrušenie konkurzu pre nedostatok majetku žiadateľa/partnera. PPP sa nevzťahuje na štátne rozpočtové a štátne príspevkové organizácie, obce a ich rozpočtové a príspevk trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Popis PPP Žiadateľ/partner, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa/partnera, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti pr Popis PPP Žiadateľ ani partner nesmú v súlade s čl. 63 ods. 6 NSU ukončiť fyzickú realizáciu všetkých HAP, t. j. plne zrealizovať všetky HAP, pred predložením ŽoNFP poskytovateľovi , a to bez ohľadu, či boli vykonané všetky súvisiace platby [1] . Realizácia HAP sa považuje za ukončenú v kalendárny deň, kedy žiadateľ kumulatívne splní nižšie uvedené podmienky: a) fyzicky zrealizoval HAP, b) predmet projektu bol riadne dodaný a žiadateľ ho prevzal a ak to vyplýva z charakteru plnenia, aj ho uviedol do užívania. Touto podmienkou nie je obmedzená možnosť predložiť projekt, ktorý je v čase predloženia ŽoNFP už čiastočne zrealizovaný, ale jeho fyzická realizácia nebola úplne ukončená. Forma preuká"
    },
    {
     "id": "PSK-MZP-021-2024-ITI-EFRR",
@@ -311,7 +352,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3539",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je realizácia adaptačných opatrení , ktorých funkciou je zadržiavanie zrážkovej vody na území (v sídlach [1] a krajine [2] ), čo prispeje k zmierneniu prejavov sucha, ako aj zvýšeniu vodozádržnej schopnosti povodia a spomaleniu odtoku zrážkovej vody , čím sa zároveň prispeje k ochrane pred povodňami. V súlade s cieľom výzvy sú predmetom podpory: 1. vodozádržné opatrenia na adaptáciu na zmenu klímy v sídlach a krajine (Tieto opatrenia nemajú protipovodňový účinok, teda neslúžia na ochranu pred povodňami. Ich primárnym cieľom je zadržanie zrážkovej vody). A / ALEBO 2. vodozádržné opatrenia s protipovodňovým účinkom v sídlach a krajine mimo vodných tokov (Vodozádržné opatrenia slúž Znenie PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo Znenie PPP V rámci tejto výzvy sú oprávnenými žiadateľmi: 1. Subjekty verejnej správy: a) ústredné orgány štátnej správy (ministerstvá a ostatné ústredné orgány štátnej správy) [1] , b) štátne rozpočtové a štátne príspevkové organizácie [2] , c) ostatné subjekty verejnej správy [3] , d) obce [4] a vyššie územné celky [5] , e) rozpočtové organizácie a príspevkové organizácie zriadené obcou alebo vyšším územným celkom [6] , f) združenia s výlučnou účasťou obcí, ktoré vznikli na základe zákona o obecnom zriadení (§ 20b až § 20f) alebo na základe Občianskeho zákonníka [7] (§ 20f až § 21), 2. Združenia právnických osôb v zmysle Občianskeho zákonníka, 3. Združenia fyzických osôb a združenia fyzick Znenie PPP Voči žiadateľovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii alebo v likvidácii. Podmienka sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa predstavuje nesplnenie predmetnej PPP. Podmienka sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii [1] (t. j. v rámci danej výzvy sa P trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Znenie PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb.  Znenie PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overenia splnenia PPP zo strany poskytovateľa Poskytovateľ v procese konania o ŽoNFP overí prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ( https://ec.europa.eu/budget/edes/index_en.cfm ) Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP v procese schvaľovania ŽoNFP (konanie o žiadostipodľa § 24 zákona o príspevkoch z fondov) v reálnom čase (v o Znenie PPP Žiadateľ je povinný disponovať povolením na realizáciu projektu vydaným príslušným povoľovacím orgánom v súlade s účinnou právnou úpravou, vrátane príslušnej projektovej dokumentácie . Účinnou právnou úpravou sa rozumie najmä: zákon č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stavebný zákon) v znení účinnom do 31.03.2025 (ďalej len „starý stavebný zákon) a príslušné vykonávacie všeobecne záväzné právne predpisy v znení účinnom do 31.03.2025, zákon č. 25/2025 Z. z. stavebný zákona o zmene a doplnení niektorých zákonov (Stavebný zákon) v znení účinnom po 31.03.2025 (nový stavebný zákon) a príslušné vykonávacie všeobecne záväzné právne predpisy v znení účinnom po 31.03.2"
    },
    {
     "id": "PSK-MZP-020-2024-ITI-EFRR",
@@ -321,7 +363,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3541",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Hlavnými cieľmi výzvy sú najmä: dosiahnutie zníženia priesakov odpadových vôd do podzemných vôd a obnova verejnej stokovej siete a čistiarní odpadových vôd (ČOV) v aglomeráciách nad 2000 EO ako aj zníženie strát vody a bezpečného zásobovania obyvateľstva pitnou vodou podľa požiadaviek vyplývajúcich zo Smernica Európskeho parlamentu a Rady (EÚ) 2020/2184 zo 16. decembra 2020 o kvalite vody určenej na ľudskú spotrebu (ďalej len „Smernica EÚ 2020/2184“) a cieľom obnovy verejného vodovodu v obciach nad 2000 obyvateľov. V nadväznosti na vyššie uvedené hlavné ciele sú hlavnými aktivitami: Obnova stokovej siete a ČOV v aglomeráciách nad 2000 (EO) Obnova verejných vodovodov v obciach nad 2000 obyvat Znenie PPP V rámci tejto výzvy je oprávneným žiadateľom subjekt verejného práva podľa § 3 ods. 3 zákona o verejných vodovodoch a verejných kanalizáciách [1] , konkrétne: obec, právnická osoba zriadená podľa osobitného predpisu [2] , na ktorej podnikaní sa majetkovou účasťou podieľajú len obce alebo združenia obcí, Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Informácie o oprávnených žiadateľoch v ŽoNFP musia byť zhodné s informáciami, ktoré sú súčasťou projektového zámeru IÚI schváleného príslušnou Radou partnerstva alebo Kooperačnou radou UMR [3] . Bližšie informácie k pr Znenie PPP Voči žiadateľovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii, alebo v likvidácii. Podmienka sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. PPP sa nevzťahuje na žiadateľa, ktorým je obec a ďalšie subjekty v súlade s § 2 zákon Znenie PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa v súlade s § 5 ods. 1 písm. d) zákona o trestnej zodpovednosti právnických osôb nevzťahuje na žiadateľa, ktorý Znenie PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek pr Znenie PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overenia splnenia PPP zo strany poskytovateľa Poskytovateľ v procese konania o ŽoNFP overí prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti ( https://ec.europa.eu/budget/edes/index_en.cfm ) Splnenie PPP Poskytovateľ overuje v konaní o ŽoNFP v procese schvaľovania ŽoNFP (konanie o žiadosti podľa § 24 v spojení s § 16 zá Znenie PPP Podmienka vysporiadania majetkovo-právnych vzťahov Žiadateľ musí mať vysporiadané majetkovo-právne vzťahy ku všetkým veciam (hnuteľným a nehnuteľným), na ktorých dochádza k realizácii projektu. Veci (hnuteľné a nehnuteľné), ktoré majú byť zhodnotené z NFP, musia byť vo výlučnom vlastníctve žiadateľa (s výnimkou pozemku, na ktorom je umiestnená stavba). Podmienka mať povolenie na realizáciu aktivít projektu Žiadateľ je povinný disponovať príslušným povolením vydaným príslušným povoľovacím orgánom v súlade s platnou právnou úpravou vrátane príslušnej projektovej dokumentácie. Platnou právnou úpravou sa myslí najmä: zákon č. 50/1976 Zb. o územnom plánovaní a stavebnom poriadku (stave"
    },
    {
     "id": "PSK-MZP-019-2024-IUI-EFRR",
@@ -331,7 +374,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3536",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "V súlade s doplnkovými opatreniami Smernice 2000/60/ES je výzva zameraná na zlepšenie zberu a čistenia komunálnych odpadových vôd v aglomeráciách do 2000 EO v území tzv. mimo dobiehajúcich regiónov. Zároveň je možné realizovať výstavbu verejného vodovodu v obciach nachádzajúcich sa v aglomeráciách do 2 000 EO za účelom zlepšenia prístupu obyvateľstva na verejné zásobovanie pitnou vodou v súlade s požiadavkami smernice 2020/2184. V rámci výzvy sú oprávnené nasledovné typy akcií: budovanie stokovej siete a ČOV v obciach do 2000 obyvateľov - IÚI, budovanie decentralizovaných systémov nakladania s komunálnymi odpadovými vodami v obciach do 2000 obyvateľov - IÚI, výstavba a rozšírenie verejných v Znenie PPP V rámci tejto výzvy je oprávneným žiadateľom/partnerom subjekt verejného práva podľa § 3 ods. 3 zákona o verejných vodovodoch a verejných kanalizáciách [1] . Oprávneným žiadateľom/partnerom je: obec, právnická osoba zriadená podľa osobitného predpisu [2] , na ktorej podnikaní sa majetkovou účasťou podieľajú len obce alebo združenia obcí, Ak je osoba konajúca v mene oprávneného žiadateľa/partnera odlišná od štatutárneho orgánu žiadateľa/partnera, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Informácie o oprávnených žiadateľoch/partneroch v ŽoNFP musia byť zhodné s informáciami, ktoré sú súčasťou projektového zámeru IÚI, časť 1 Identifikácia žiadateľa, s Znenie PPP Voči žiadateľovi/partnerovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii alebo v likvidácii. Podmienka sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa/partnera alebo zrušenie konkurzu pre nedostatok majetku žiadateľa/partnera. PPP sa nevzťahuje na žiadateľa/partnera, ktorým je obec a ďalšie subjekty v súlade s § 2 zákona o Znenie PPP Žiadateľ/partner, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa/partnera, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa v súlade s § 5 ods. 1, písm. d) zákona o trestnej zodpovednosti právnických osôb nevzťahuje na žiadateľa Znenie PPP Voči žiadateľovi/partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 %NFP . Uvedené sa posudzuje na úrovni žiadateľa a partnera individuálne k hodnote NFP prislúchajúceho na časť projektu realizovaného žiadateľom a partnerom podľa údajov v predloženej ŽoNFP. Voči žiadateľovi/p Znenie PPP Žiadateľ/partner nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overenia splnenia PPP zo strany poskytovateľa Poskytovateľ v procese konania o ŽoNFP overí prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti ( https://ec.europa.eu/budget/edes/index_en.cfm ) Splnenie PPP Poskytovateľ overuje v konaní o ŽoNFP , v reálnom čase (v okamihu výkonu overenia). Ukončenie uplatniteľnosti Znenie PPP Podmienka vysporiadania majetkovo-právnych vzťahov Žiadateľ/partner musí mať vysporiadané majetkovo-právne vzťahy ku všetkým veciam (hnuteľným a nehnuteľným), na ktorých dochádza k realizácii projektu. Veci (hnuteľné a nehnuteľné), ktoré majú byť zhodnotené z NFP, musia byť vo výlučnom vlastníctve žiadateľa/partnera (s výnimkou pozemku, na ktorom je umiestnená stavba). Žiadateľ a každý z partnerov môže zhodnotiť výlučne vlastný majetok. Žiadateľ nemôže zhodnotiť majetok partnera a partner nemôže zhodnotiť majetok žiadateľa alebo ďalšieho partnera. Podmienka mať povolenie na realizáciu aktivít projektu Žiadateľ/partner je povinný disponovať príslušným povolením vydaným príslušným p"
    },
    {
     "id": "PSK-MZP-018-2024-ITI-EFRR",
@@ -341,7 +385,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3528",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je podporiť prechod na obehové hospodárstvo podporou predchádzania vzniku biologicky rozložiteľných komunálnych odpadov (ďalej len „BRKO“) v súlade Programom prechádzania vzniku odpadu SR [1] . Oprávnenou hlavnou aktivitou projektu je nákup záhradných kompostérov (kompostovacích zásobníkov [2] ) (ďalej len „záhradný kompostér“ alebo „kompostér“) na predchádzanie vzniku biologicky rozložiteľných komunálnych odpadov produkovaných domácnosťami v rodinných domoch pre vlastné kompostovanie a domácnosťami v bytových domoch pre kompostovanie v komunite. Oprávnenými žiadateľmi sú subjekty zabezpečujúce výkon samosprávnych úloh alebo subjekty, ktoré konajú ako verejné orgány vykonávajúce Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi subjekty zabezpečujúce výkon samosprávnych úloh alebo subjekty, ktoré konajú ako verejné orgány vykonávajúce verejnú právomoc v oblasti zabezpečovania verejnoprospešných služieb nakladania s KO; konkrétne: obec [1] , združenie obcí [2] , združenie právnických osôb, ktorého členmi sú výlučne obce [3] . Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Oprávnený žiadateľ v ŽoNFP musí byť zhodný s oprávneným žiadateľom uvedeným v PZ IÚ, ktorý bol schválený príslušnou Radou partnerstva alebo Kooperačnou radou UMR [4] . Bližšie Popis PPP Voči žiadateľovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii alebo v likvidácii. Podmienka sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. PPP sa nevzťahuje na subjekty uvedené v § 2 zákona o konkurze a reštrukturalizácii [1] (t. j. v rámci danej výzvy sa PPP nevzťa Popis PPP Žiadateľ, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zmeraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. PPP sa nevzťahuje na subjekty uvedené v § 5 ods. 1 zákona o trestnej zodpovednosti právnických osôb (t. j. obce). Forma preu Popis PPP Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek pr Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overenia splnenia PPP zo strany poskytovateľa Poskytovateľ overuje splnenie tejto PPP priamo prostredníctvom informácií evidovaných v EDES, ktorý je dostupný na https://ec.europa.eu/budget/edes/index_en.cfm . Splnenie PPP poskytovateľ overuje v konaní o ŽoNFP v procese schvaľovania ŽoNFP (konanie o žiadosti podľa § 16 zákona o príspevkoch z fondov) v reálnom čase (v okamihu výkon"
    },
    {
     "id": "PSK-MZP-002-2023-DV-KF",
@@ -351,7 +396,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=2839",
     "deadline": "2027-02-01",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Výzva je zameraná na zlepšenie zberu a čistenia komunálnych odpadových vôd v aglomeráciách a prístupu k pitnej vode pre obyvateľstvo. V rámci výzvy sú oprávnené nasledovné typy akcií/hlavné aktivity projektu: budovanie stokovej siete a čistiarní odpadových vôd (ďalej len „ČOV“) v aglomeráciách nad 2000 EO, budovanie ČOV v aglomeráciách do 2000 EO, budovanie decentralizovaných systémov nakladania s komunálnymi odpadovými vodami v aglomeráciách nad 2000 EO, výstavba a rozšírenie verejných vodovodov v aglomeráciách nad 2000 EO za podmienky súbežnej výstavby alebo existencie infraštruktúry na nakladanie s komunálnymi odpadovými vodami Oprávnené aglomerácie pre jednotlivé typy akcií/hlavné aktivi Popis PPP V rámci tejto výzvy je oprávneným žiadateľom/partnerom subjekt verejného práva podľa § 3 ods. 3 zákona o verejných vodovodoch a verejných kanalizáciách [1] . Oprávneným žiadateľom/partnerom je: obec, právnická osoba zriadená podľa osobitného predpisu [2] , na ktorej podnikaní sa majetkovou účasťou podieľajú len obce alebo združenia obcí, Ak je osoba konajúca v mene oprávneného žiadateľa/partnera odlišná od štatutárneho orgánu žiadateľa/partnera, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Spôsob preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulára ŽoNFP, tabuľka č. 1 - žiadateľ preukáže, že patrí medz Popis PPP Voči žiadateľovi/partnerovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. PPP sa nevzťahuje na žiadateľa/partnera, ktorým je obec a ďalšie subjekty v súlade s § 2 zákona o konkurze a reštru Popis PPP Žiadateľ/partner, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa/partnera, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa v súlade s § 5 ods. 1 zákona o trestnej zodpovednosti právnických osôb nevzťahuje na žiadateľ Popis PPP Voči žiadateľovi/partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP. Uvedené sa posudzuje na úrovni žiadateľa a partnera individuálne k hodnote NFP prislúchajúceho na časť projektu realizovaného žiadateľom a partnerom podľa údajov v predloženej ŽoNFP. Voči žiadateľovi/pa Popis PPP Žiadateľ/partner nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Spôsob preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ v procese konania o ŽoNFP overí prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ), a to v jeho neverejnej časti ( https://ec.europa.eu/budget/edes/index_en.cfm ) Čas plnenia/overenia PPP Splnenie PPP Poskytovateľ overuje v konaní o ŽoNFP , v reálnom čase (v okamihu výkonu overenia). PPP m Popis PPP Žiadateľ/partner nesmie v súlade s čl. 63 ods. 6 NSU ukončiť fyzickú realizáciu všetkých hlavných aktivít projektu, t. j. plne zrealizovať všetky hlavné aktivity projektu pred predložením ŽoNFP poskytovateľovi. Realizácia hlavnej aktivity projektu sa považuje za ukončenú v kalendárny deň, kedy žiadateľ/partner kumulatívne splní nižšie uvedené podmienky: fyzicky zrealizoval hlavnú aktivitu projektu, predmet projektu bol riadne dodaný a žiadateľ/partner ho prevzal a ak to vyplýva z charakteru plnenia, aj ho uviedol do užívania. Spôsob preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulára ŽoNFP, tabuľka č. 9 - Harmonogram realizácie a Popis PPP Podmienka vysporiadania majetkovo-právnych vzťahov Žiadateľ/partner musí mať vysporiadané majetkovo-právne vzťahy ku všetkým veciam (hnuteľným a nehnuteľným), na ktorých dochádza k realizácii projektu. Veci (hnuteľné a nehnuteľné), ktoré majú byť zhodnotené z NFP, musia byť vo výlučnom vlastníctve žiadateľa/partnera (s výnimkou pozemku na ktorom je umiestnená stavba). Žiadateľ a každý z partnerov môže zhodnotiť výlučne vlastný majetok. Žiadateľ nemôže zhodnotiť majetok partnera a partner nemôže zhodnotiť majetok žiadateľa alebo ďalšieho partnera. Podmienka mať povolenie na realizáciu aktivít projektu: Žiadateľ/partner je povinný disponovať príslušným povolením vydaným príslušným po"
    },
    {
     "id": "PSK-MZP-001-2023-DV-EFRR",
@@ -361,7 +407,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=2848",
     "deadline": "2027-02-01",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Výzva je zameraná na zlepšenie zberu a čistenia komunálnych odpadových vôd v aglomeráciách a prístupu k pitnej vode pre obyvateľstvo. V rámci výzvy sú oprávnené nasledovné typy akcií/hlavné aktivity projektu: budovanie stokovej siete a čistiarní odpadových vôd (ďalej len „ČOV“) v aglomeráciách nad 2000 EO, budovanie ČOV v aglomeráciách do 2000 EO, budovanie decentralizovaných systémov nakladania s komunálnymi odpadovými vodami v aglomeráciách nad 2000 EO, výstavba a rozšírenie verejných vodovodov v aglomeráciách nad 2000 EO za podmienky súbežnej výstavby alebo existencie infraštruktúry na nakladanie s komunálnymi odpadovými vodami Oprávnené aglomerácie pre jednotlivé typy akcií/hlavné aktivi V rámci tejto výzvy je oprávneným žiadateľom/partnerom subjekt verejného práva podľa § 3 ods. 3 zákona o verejných vodovodoch a verejných kanalizáciách [1] . Oprávneným žiadateľom/partnerom je: obec, právnická osoba zriadená podľa osobitného predpisu [2] , na ktorej podnikaní sa majetkovou účasťou podieľajú len obce alebo združenia obcí, Ak je osoba konajúca v mene oprávneného žiadateľa/partnera odlišná od štatutárneho orgánu žiadateľa/partnera, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Spôsob preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulára ŽoNFP, tabuľka č. 1 - žiadateľ preukáže, že patrí medzi oprávnen Popis PPP Voči žiadateľovi/partnerovi nesmie byť vyhlásené konkurzné konanie ani povolená reštrukturalizácia a nesmie byť v konkurze alebo v reštrukturalizácii a nesmie byť v likvidácii. PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Nesplnenie tejto PPP predstavuje aj zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa. PPP sa nevzťahuje na žiadateľa/partnera, ktorým je obec a ďalšie subjekty v súlade s § 2 zákona o konkurze a reštru Popis PPP Žiadateľ/partner, ktorým je právnická osoba, nemôže mať právoplatne uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa zákona o trestnej zodpovednosti právnických osôb [1] . PPP sa vzťahuje aj na žiadateľa/partnera, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona o trestnej zodpovednosti právnických osôb. Podmienka sa v súlade s § 5 ods. 1 zákona o trestnej zodpovednosti právnických osôb nevzťahuje na žiadateľ Popis PPP Voči žiadateľovi/partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [1] (s výnimkou exekúcie, ktorej výkon je odložený zložením zábezpeky podľa Exekučného poriadku), ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu v súhrnnej výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 1 % NFP. Uvedené sa posudzuje na úrovni žiadateľa a partnera individuálne k hodnote NFP prislúchajúceho na časť projektu realizovaného žiadateľom a partnerom podľa údajov v predloženej ŽoNFP. Voči žiadateľovi/pa Popis PPP Žiadateľ/partner nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 137 nariadenia o rozpočtových pravidlách [1] . Spôsob preukázania splnenia PPP zo strany žiadateľa Žiadateľ nepreukazuje splnenie tejto PPP osobitnou prílohou ŽoNFP. Spôsob overovania PPP zo strany poskytovateľa Poskytovateľ v procese konania o ŽoNFP overí prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti ( https://ec.europa.eu/budget/edes/index_en.cfm ) Čas plnenia/overenia PPP Splnenie PPP Poskytovateľ overuje v konaní o ŽoNFP , v reálnom čase (v okamihu výkonu overenia). PPP mus Popis PPP Žiadateľ/partner nesmie v súlade s čl. 63 ods. 6 NSU ukončiť fyzickú realizáciu všetkých hlavných aktivít projektu, t. j. plne zrealizovať všetky hlavné aktivity projektu pred predložením ŽoNFP poskytovateľovi. Realizácia hlavnej aktivity projektu sa považuje za ukončenú v kalendárny deň, kedy žiadateľ/partner kumulatívne splní nižšie uvedené podmienky: fyzicky zrealizoval hlavnú aktivitu projektu, predmet projektu bol riadne dodaný a žiadateľ/partner ho prevzal a ak to vyplýva z charakteru plnenia, aj ho uviedol do užívania. Spôsob preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulára ŽoNFP, tabuľka č. 9 - Harmonogram realizácie a Popis PPP Podmienka vysporiadania majetkovo-právnych vzťahov Žiadateľ/partner musí mať vysporiadané majetkovo-právne vzťahy ku všetkým veciam (hnuteľným a nehnuteľným), na ktorých dochádza k realizácii projektu. Veci (hnuteľné a nehnuteľné), ktoré majú byť zhodnotené z NFP, musia byť vo výlučnom vlastníctve žiadateľa/partnera (s výnimkou pozemku na ktorom je umiestnená stavba). Žiadateľ a každý z partnerov môže zhodnotiť výlučne vlastný majetok. Žiadateľ nemôže zhodnotiť majetok partnera a partner nemôže zhodnotiť majetok žiadateľa alebo ďalšieho partnera. Podmienka mať povolenie na realizáciu aktivít projektu: Žiadateľ/partner je povinný disponovať príslušným povolením vydaným príslušným po"
    },
    {
     "id": "PSK-MZ-002-2024-IUI-EFRR",
@@ -371,7 +418,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3328",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je rozvíjať miestnu infraštruktúru v oblasti ambulantnej zdravotnej starostlivosti za účelom združovania všeobecných lekárov a špecialistov, vďaka čomu sa zabezpečí dostupnosť v oblasti prevencie, diagnostiky, liečby a starostlivosti o pacientov na lokálnej, resp. komunitnej úrovni a vytvoria sa podmienky pre poskytovanie najmä základného sociálneho poradenstva pre klientov zariadenia. CIZS budú realizované v rámci integrovaných územných investícií, t. j. každý samosprávny kraj má vyčlenené finančné prostriedky, ktoré je v rámci daného územia možné použiť na realizáciu CIZS. Každá žiadosť o nenávratný finančný príspevok (ďalej ako „ŽoNFP“ alebo „žiadosť“) musí odzrkadľovať proje Oprávneným žiadateľom na predloženie ŽoNFP je: subjekt územnej samosprávy, ktorým je obec alebo VÚC; nezisková organizácia zriadená podľa zákona č. 213/1997 Z. z. o neziskových organizáciách poskytujúcich všeobecne prospešné služby v znení neskorších predpisov (ďalej len „zákon o n. o.“), ktorej zakladateľom je obec a/alebo VÚC a poskytovatelia zdravotnej starostlivosti. Osoba konajúca v mene oprávneného žiadateľa, ak je odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená na výkon predmetných úkonov. Žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt v zmysle článku 135 nariadenia č. 2018/1046. Voči žiadateľovi nie je v zmysle zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov vedené konkurzné konanie, reštrukturalizačné konanie, nie je v konkurze ani v reštrukturalizácii. Zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa predstavuje nesplnenie predmetnej podmienky. Podmienka sa nevzťahuje na žiadateľa, ktorým je obec alebo vyšší územný celok v súlade s § 2 zákona o konkurze a reštrukturalizácii. Podmienka sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o  Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku [7], ani vedený iný výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššie ako 10 tis. eur. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej ŽoNFP žiadateľa. V prípade, ak celková súhrnná výška vymáhaného nároku za všetky Podmienka sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona č. 91/2016 Z. z. o trestnej zodpovednosti právnických osôb a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Podmienka sa nevzťahuje na právnické osoby, ktoré sú vymedzené v § 5 zákona č. 91/2016 Z. z. o trestnej zodpovednosti právnických osôb a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Voči žiadateľovi sa nenárokuje vrátenie pomoci na základe rozhodnutia Európskej komisie, ktorým bola pomoc označená za neoprávnenú a nezlučiteľnú s vnútorným trhom. Žiadateľ musí byť finančne spôsobilý na spolufinancovanie projektu. Výška spolufinancovania projektu zo strany žiadateľa sa stanovuje minimálne ako rozdiel medzi celkovými oprávnenými výdavkami projektu a žiadaným NFP. Počas realizácie projektu je prijímateľ okrem povinného spolufinancovania projektu povinný zabezpečiť aj finančné prostriedky na financovanie prípadných neoprávnených výdavkov, ktoré vzniknú v priebehu realizácie projektu."
    },
    {
     "id": "PSK-MSVVM-045-2026-DV-EFRR",
@@ -381,7 +429,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3790",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je podpora rozvoja ľudských zdrojov v súlade s potrebami odvetví platformy STEP2 - digitálne technológie a špičkové technologické inovácie, čisté technológie efektívne využívajúce zdroje, biotechnológie a obranné technológie. Tento cieľ bude napĺňaný prostredníctvom tvorby a realizácie vzdelávacích programov zameraných na získanie mikroosvedčenia a/alebo profesijnej kvalifikácie. Podporené budú najmä flexibilné, krátkodobé formy vzdelávania, ktoré umožnia účastníkom získať, doplniť, rozšíriť alebo prehĺbiť odborné zručnosti a vedomosti nevyhnutné pre vývoj a/alebo výrobu kritických technológií v odvetviach platformy STEP. Výzva prispeje k zvyšovaniu úrovne zručností / kvalifikác Oprávnenými žiadateľmi sú: vysoké školy podľa § 2 ods. 2 písm. a), b) a c) zákona č. 131/2002 Z. z. o vysokých školách a o zmene a doplnení niektorých zákonov ako vzdelávacie inštitúcie v systéme celoživotného vzdelávania v zmysle § 4 ods. 1 písm. a) zákona č. 292/2024 Z. z. vzdelávacie inštitúcie v systéme celoživotného vzdelávania v zmysle § 4 ods. 1 zákona č. 292/2024 Z. z. okrem vysok ých škôl Podmienkou oprávnenosti žiadateľa je, aby organizácia v deň predloženia žiadosti o NFP (t. j. deň doručenia podpísanej žiadosti o NFP osobou oprávnenou konať v mene žiadateľa do elektronickej schránky poskytovateľa ) bola zapísaná v registri certifikovaných vzdelávacích inštitúcií podľa § 10 zákona Žiadateľ nesmie byť evidovaný v EDES ako vylúčená osoba alebo subjekt v zmysle čl. 137 nariadenia 2024/2509 . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy Spôsob overenia: Údaje v EDES a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti: Do skončenia konania o žiadosti o NFP. Voči žiadateľovi nesmie byť vyhlásený konkurz ani povolená reštrukturaliz ácia a nesmie byť v likvidácii. Zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa predstavuje nesplnenie predmetnej podmienky. Podmienka sa nevzťahuje na subjekty podľa § 2 zákona č. 7/20 0 5 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy Spôsob overenia: Ú daje v Registri predinsolvenčných , likvidačných a insolvenčných konaní https://replik.justice.sk/ru-verejnost-web/ . Ukončenie uplatniteľnosti: Až do skončenia doby udržateľnosti projektu - v zmysle čl. Žiadateľ ne smie mať právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby , trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa osobitného predpisu . Podmienka sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona č. 91/2016 Z. z. Podmienka sa nevzťahuje na tie právnické osoby, ktoré sú vymedzené v § 5 zákona č. 91/2016 Z. z . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy Spôsob overenia: Ú daje evidované v informačných systé Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku , ani vedený iný výkon rozhodnutia podľa osobitných predpisov, predmetom ktorého je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 2 000 EUR. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej žiadosti o NFP. V prípade, ak celková súhrnná výška vymáhaného nároku za všetky exekú"
    },
    {
     "id": "PSK-MPSVR-075-2026-DV-EFRR",
@@ -391,7 +440,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3838",
     "deadline": "2027-03-01",
     "support": "podpora najviac 92 %",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Cieľom dopytovej výzvy je podporiť zvyšovanie kapacít zariadení starostlivosti o deti do troch rokov veku dieťaťa [1] pomocou výstavby, rekonštrukcie a obnovy týchto zariadení, v súlade s prijatými barcelonskými cieľmi do roku 2030 [2] , ktoré kladú dôraz na odstránenie prekážok účasti žien na trhu práce v oblasti starostlivosti o deti a zvyšovanie zapojenia detí do procesu výchovy a vzdelávania. Táto oblasť podpory je pre rodiny s deťmi do troch rokov veku dieťaťa veľmi dôležitá a má vplyv na možnosti návratu rodičov na trh práce. Cieľom tejto výzvy je zvýšenie kapacít zariadení starostlivosti o deti, aby boli pre rodičov dostupné a spĺňali všetky predpoklady na poskytovanie kvalitnej staro Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia PO, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku (PPP) vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku."
    },
    {
     "id": "PSK-MPSVR-065-2025-DV-EFRR",
@@ -401,7 +451,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3714",
     "deadline": null,
     "support": "podpora najviac 92 %",
-    "note": ""
+    "note": "",
+    "about": "Realizáciou výzvy sa zabezpečí vytvorenie podmienok pre zlepšenie kvality života detí/mladých dospelých, tehotných žien a týchto žien po pôrode a ich detí, ako aj ďalších plnoletých fyzických osôb, pre ktoré sú vykonávané opatrenia sociálnoprávnej ochrany detí a sociálnej kurately (ďalej len „SPOD a SK“) centrami pre deti a rodiny (ďalej len „CDR“) ambulantnou, terénnou a pobytovou formou, a to: zmenou úrovne priestorových podmienok v CDR a celkovým zlepšením podmienok starostlivosti o deti/mladých dospelých, tehotné ženy a tieto ženy po pôrode a ich deti a ďalšie plnoleté fyzické osoby, pre ktoré sa vykonávajú opatrenia SPOD a SK v CDR, vrátane detí a mladých dospelých žijúcich v profesioná Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia PO, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku (PPP) vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku."
    },
    {
     "id": "PSK-MPSVR-053-2024-ITI-EFRR",
@@ -411,7 +462,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3642",
     "deadline": null,
     "support": "podpora najviac 92 %",
-    "note": ""
+    "note": "",
+    "about": "Cieľom integrovanej výzvy je dobudovanie sociálnej infraštruktúry. V rámci výzvy je oprávnený nasledovný typ akcie z P SK a k nim vo výzve zadefinované aktivity: RSO4.3 Podpora sociálno-ekonomického začlenenia marginalizovaných komunít, domácností s nízkym príjmom a znevýhodnených skupín vrátane osôb s osobitnými potrebami prostredníctvom integrovaných akcií vrátane bývania a sociálnych služieb Dobudovanie komunitných centier a zlepšenie ich vybavenosti (možné realizovať „Aktivitu A“) Zabezpečenie dostupnej a prístupnej infraštruktúry pre potreby sociálnych služieb krízovej intervencie, vrátane ich vybavenosti (MRR/VRR) (možné realizovať „Aktivitu B“) RSO4.5 Zabezpečenie rovného prístupu k z Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku (PPP) vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podmienka, že žiadateľ/partner, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia PO, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku. Podrobnejšie informácie ohľadom podmienok poskytnutia príspevku (PPP) vrátane formy preukázania, spôsobu overenia a ukončenia uplatniteľnosti sú uvedené v prílohe – Špecifikácia podmienok poskytnutia príspevku."
    },
    {
     "id": "PSK-MIRRI-986-2026-TP-EFRR",
@@ -421,7 +473,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3766",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je urýchlenie implementácie fondov EÚ a zvýšenie jej kvality prostredníctvom zabezpečenia stabilných, kvalitných a odborne zdatných AK mesta Prešov vrátane ich adekvátneho vybavenia a podpory. Hlavná Aktivita bude zameraná na financovanie administratívnych kapacít a zamestnancov vykonávajúcich činnosti na základe dohôd o prácach vykonávaných mimo pracovného pomeru uzatvorených podľa Zákonníka práce, ktorí vykonávajú činnosti súvisiace s implementáciou fondov EÚ. V rámci tejto výzvy je oprávneným žiadateľom mesto ako právnická osoba podľa zákona č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov. Oprávneným žiadateľom je mesto Prešov. Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Forma preukázania splnenia PPP zo strany žiadateľa: Údaje uvedené vo formulári ŽoNFP, časť 1. Identifikácia žiadateľa . Plnomocenstvo pre zastupovanie vo veci ŽoNFP - relevantné, ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu. Spôsob overenia splnenia PPP zo strany poskytovateľa: Na základe údajov poskytnutých  Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) v zmysle čl. 137 Nariadenia európskeho parlamentu a Rady (EÚ, Euratom) 2024/2509. Forma preukázania splnenia PPP zo strany žiadateľa: Nevyžaduje sa. Spôsob overenia splnenia PPP zo strany poskytovateľa: Údaje v Systéme včasného odhaľovania rizika a vylúčených subjektov (EDES) a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP: Do skončenia konania o ŽoNFP. Voči žiadateľovi nesmie byť vedená exekúcia podľa exekučného poriadku [1] , ani vedený výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššie ako 1 000 EUR požadovaného v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej ŽoNFP žiadateľa. V prípade, ak celková súhrnná výška vymáhan"
    },
    {
     "id": "PSK-MIRRI-972-2025-TP-EFRR",
@@ -431,7 +484,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3731",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Stručný cieľ výzvy: Cieľom výzvy je urýchlenie implementácie fondov EÚ a zvýšenie jej kvality prostredníctvom zabezpečenia stabilných, kvalitných a odborne zdatných AK miest území udržateľného mestského rozvoja vrátane ich adekvátneho vybavenia a podpory. Hlavná aktivita bude zameraná na financovanie administratívnych kapacít a zamestnancov vykonávajúcich činnosti na základe dohôd o prácach vykonávaných mimo pracovného pomeru uzatvorených podľa Zákonníka práce, ktorí vykonávajú činnosti súvisiace s implementáciou fondov EÚ. V rámci tejto výzvy je oprávneným žiadateľom mesto ako právnická osoba podľa zákona č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov. Oprávneným žiadateľom sú nasledujúce mestá územia udržateľného mestského rozvoja: Banská Bystrica Bratislava Košice Lučenec Nitra Poprad Prešov Prievidza Rimavská Sobota Trenčín Trnava Žilina Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Forma preukázania splnenia PPP zo strany žiadateľa: Údaje uvedené vo formulári ŽoNFP, časť 1. Identifikácia žiadateľa . Plnomocenstvo pre zastupovanie vo veci ŽoNFP - relevantné, ak je osoba ko Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) v zmysle čl. 137 Nariadenia európskeho parlamentu a Rady (EÚ, Euratom) 2024/2509. Forma preukázania splnenia PPP zo strany žiadateľa: Nevyžaduje sa. Spôsob overenia splnenia PPP zo strany poskytovateľa: Údaje v Systéme včasného odhaľovania rizika a vylúčenia (EDES) a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP: Do skončenia konania o ŽoNFP. Voči žiadateľovi nesmie byť vedená exekúcia podľa exekučného poriadku [1] , ani vedený výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššie ako 1 000 EUR požadovaného v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej ŽoNFP žiadateľa. V prípade, ak celková súhrnná výška vymáhan V rámci tejto výzvy je oprávneným žiadateľom mesto ako právnická osoba podľa zákona č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov. Oprávneným žiadateľom sú nasledujúce mestá územia udržateľného mestského rozvoja: Banská Bystrica Bratislava Košice Lučenec Nitra Poprad Prievidza Rimavská Sobota Trenčín Trnava Žilina Ak je osoba konajúca v mene oprávneného žiadateľa odlišná od štatutárneho orgánu žiadateľa, musí byť riadne splnomocnená, resp. poverená na výkon predmetných úkonov. Forma preukázania splnenia PPP zo strany žiadateľa: Údaje uvedené vo formulári ŽoNFP, časť 1. Identifikácia žiadateľa . Plnomocenstvo pre zastupovanie vo veci ŽoNFP - relevantné, ak je osoba konajúca "
    },
    {
     "id": "PSK-MIRRI-923-2024-TP-EFRR",
@@ -441,7 +495,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3211",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "V rámci tejto výzvy je oprávneným žiadateľom mesto ako právnická osoba podľa zákona č. 369/1990 Zb. o obecnom zriadení v znení neskorších predpisov. Oprávneným žiadateľom sú nasledujúce mestá územia udržateľného mestského rozvoja: Banská Bystrica Bratislava Košice Nitra Poprad Prešov Prievidza Rimavská Sobota Trenčín Trnava Zvolen Žilina Forma preukázania PPP zo strany žiadateľa: Údaje uvedené vo formulári ŽoNFP, časť 1. Identifikácia žiadateľa . Spôsob overenia PPP: Na základe údajov poskytnutých v rámci dokumentácie ŽoNFP; ITMS. Ukončenie uplatniteľnosti: Do skončenia trvania zmluvy o poskytnutí NFP. Slovné spojenie „skončenie trvania zmluvy o poskytnutí NFP“ nezahŕňa výnimky podľa čl. 5 o Žiadateľ nemôže byť identifikovaný v systéme včasného odhaľovania rizika a vylúčenia (EDES). Spôsob overenia v systéme včasného odhaľovania rizika a vylúčených subjektov, a to v jeho verejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti: Do skončenia konania o žiadosti a je potrebné ju plniť kontinuálne počas realizácie projektu."
    },
    {
     "id": "PSK-MIRRI-619-2024-ITI-EFRR",
@@ -451,7 +506,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3424",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Primárnym cieľom Výzvy pre mechanizmus integrovaného územného rozvoja, ktorá je vypracovaná v zmysle § 14 zákona č. 121/2022 Z. z. o príspevkoch z fondov Európskej únie a o zmene a doplnení niektorých zákonov (ďalej ako „zákon o príspevkoch z fondov“), je prostredníctvom nenávratného finančného príspevku (ďalej ako „NFP“): Zabezpečenie rozvoja obcí, miest a regiónov (ďalej len „mestá a regióny”) prostredníctvom implementácie inovatívnych technologických a netechnologických riešení a inteligentného riadenia v rámci podpory rozvoja tvorby, spracovania, využívania a prepájania dát v rámci verejnej správy, najmä rozvoja dátových platforiem, využívania priestorových a otvorených dát a súvisiacich V rámci tejto Výzvy sú oprávnenými žiadateľmi nasledovné subjekty (v zmysle zákona č. 539/2008 Z. z. o podpore regionálneho rozvoja) : Obec v zmysle zákona č. 369/1990 Zb. o obecnom zriadení vrátane nimi zriadených a založených organizácií, Vyššie územné celky v zmysle zákona č. 302/2001 Z. z. o samosprávnych vyšších územných celkov a o zmene a doplnení niektorých zákonov (zákon o samosprávnych krajoch) vrátane nimi zriadených a založených organizácií, záujmové združenia právnických osôb, ktoré budú aktivity realizovať v prostredí obcí. Žiadateľ je oprávnený predložiť v rámci aj viac ako jednu ŽoNFP . Oprávneným žiadateľom je len subjekt, ktorému bol schválený príslušný PZ IÚI/PZ IÚI UMR pro Voči žiadateľovi/partnerovi nie je vyhlásený konkurz ani povolená reštrukturalizácia [1] a nie je v likvidácii. Podmienka sa nevzťahuje na subjekty podľa § 2 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Forma preukázania žiadateľom/partnerom a spôsob overenia poskytovateľom: Žiadateľ/partner nepredkladaná osobitnú prílohu. Overenie údajov prostredníctvom ITMS, ktorý je integrovaný s informačným systémom Registra úpadcov, resp. - Register úpadcov, Obchodný vestník, Register a identifikátor právnických osôb, podnikateľov a orgánov verejnej moci, https://ru.justice.sk/ru-verejnost-web/pages/searchKonanie.xhtml?query , https://oversi.gov.sk/ Ukončenie upla Voči žiadateľovi/partnerovi nesmie byť vedený výkon rozhodnutia. Voči žiadateľovi/partnerovi nesmie byť vedená exekúcia podľa exekučného poriadku, ani vedený výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššie ako 5000 EUR požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi/partnerovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projek Podmienka, že žiadateľ/partner nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 135 nariadenia č. 2018/1046). Forma preukázania žiadateľom/partnerom a spôsob overenia poskytovateľom: Žiadateľ/partner nepredkladaná osobitnú prílohu . Overenie údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 nariadenia o spoločných ustanoveniach."
    },
    {
     "id": "PSK-MIRRI-613-2024-ITI-EFRR",
@@ -461,7 +517,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3080",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Primárnym cieľom Výzvy pre mechanizmus integrovaného územného rozvoja, ktorá je vypracovaná v zmysle § 14 zákona č. 121/2022 Z. z. o príspevkoch z fondov Európskej únie a o zmene a doplnení niektorých zákonov (ďalej ako „zákon o príspevkoch z fondov“), je prostredníctvom nenávratného finančného príspevku (ďalej ako „NFP“): Komplexná podpora a rozvoj regionálnych inovačných ekosystémov (ďalej ako „RIE“) a mestských inovačných ekosystémov (ďalej ako „MIE“) prostredníctvom podpory koordinačných, kooperačných a komunikačných aktivít a regionálnych/mestských inovačných autorít funkčných na princípe tripartity (možnosť aj štvorpartity), podľa špecifík a potrieb vyšších územných celkov/udržateľného V rámci tejto Výzvy sú oprávnenými žiadateľmi nasledovné subjekty (v zmysle zákona č. 539/2008 Z. z. o podpore regionálneho rozvoja) : Záujmové združenia právnických osôb zriadené v zmysle § 20f zákona č. 40/1964 Zb. Občianskeho zákonníka (zriadené alebo založené prostredníctvom vyššieho územného celku/obce (mesta)), Vyššie územné celky v zmysle zákona č. 302/2001 Z. z. o samosprávnych vyšších územných celkov a o zmene a doplnení niektorých zákonov (zákon o samosprávnych krajoch) ( s výnimkou Bratislavského samosprávneho kraja ), Obec (mesto) v zmysle zákona č. 369/1990 Zb. o obecnom zriadení ( s výnimkou obcí (miest) v rámci Bratislavského kraja ), Neziskové organizácie zriadené v zmysle zá Preukázanie súladu projektu so strategickými a špecifickými cieľmi územných strategických dokumentov a územnoplánovaciu dokumentáciou. Žiadateľ, ktorý je subjektom územnej samosprávy má schválený program rozvoja a príslušnú územnoplánovaciu dokumentáciu v súlade s ustanovením § 7 ods. 8 zákona č. 539/2008 Z. z. o podpore regionálneho rozvoja v znení neskorších predpisov (relevantné pre subjekty územnej samosprávy). Forma preukázania žiadateľom a spôsob overenia poskytovateľom: Príloha ŽoNFP - Uznesenie (výpis z uznesenia) zastupiteľstva subjektu územnej samosprávy o schválení programu rozvoja (programu hospodárskeho a sociálneho rozvoja) a príslušnej územnoplánovacej dokumentácie alebo čestn Voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia [1] a nie je v likvidácii. Podmienka sa nevzťahuje na subjekty podľa § 2 zákona č. 7/2005 Z. z. o konkurze a reštrukturalizácii v znení neskorších predpisov. Forma preukázania žiadateľom a spôsob overenia poskytovateľom: Žiadateľ nepredkladaná osobitnú prílohu. Overenie údajov prostredníctvom ITMS, ktorý je integrovaný s informačným systémom Registra úpadcov, resp. - Register úpadcov, Obchodný vestník, Register a identifikátor právnických osôb, podnikateľov a orgánov verejnej moci, https://ru.justice.sk/ru-verejnost-web/pages/searchKonanie.xhtml?query , https://oversi.gov.sk/ Ukončenie uplatniteľnosti PPP: Do skončenia Voči žiadateľovi nesmie byť vedený výkon rozhodnutia. Voči žiadateľovi nesmie byť vedená exekúcia podľa exekučného poriadku, ani vedený výkon rozhodnutia podľa osobitných predpisov, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššie ako 5000 EUR požadovaného žiadateľom v podanej ŽoNFP. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej Ž Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES). Forma preukázania žiadateľom a spôsob overenia poskytovateľom: Žiadateľ nepredkladaná osobitnú prílohu . Overenie údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho verejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP: Do skončenia konania o žiadosti."
    },
    {
     "id": "PSK-MIRRI-032-2026-DV-EFRR",
@@ -471,7 +528,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3826",
     "deadline": "2027-02-28",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Cieľom výzvy je podpora miestnych komunikácií v obciach do 1 000 obyvateľov (vrátane) ako významného prvku dopravnej obslužnosti územia zabezpečujúceho mobilitu obyvateľov a prístup k objektom občianskej vybavenosti alebo k cestnej sieti vyššieho významu. Miestne komunikácie v týchto obciach často plnia funkciu prieťahov ciest vyššieho dopravného významu a v mnohých prípadoch predstavujú jedinú infraštruktúru zabezpečujúcu dopravnú dostupnosť územia. Z tohto dôvodu sú kľúčové pre každodennú mobilitu obyvateľov a zabezpečenie prístupu k základným službám. Podpora bude smerovať do modernizácie a výstavby miestnych komunikácií pri zohľadnení obdobných kritérií, aké sa uplatňujú pri cestách II.  Podmienka oprávnenosti žiadateľa Forma preukázania zo strany žiadateľa: · Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy. · Príloha ŽoNFP: a. Plnomocenstvo na zastupovanie žiadateľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Slovensko [1] (ak relevantné). V prípade nerelevantnosti žiadateľ túto prílohu nepredkladá. Žiadateľ predkladá prílohu v ITMS21+ vo forme skenu podpísaného listinného originálu [2] (vo formáte .pdf). Spôsob overenia zo strany poskytovateľa : Overenie údajov vo formulári a z predložených príloh ŽoNFP, overenie podľa príl Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatiteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Poznámka: Podmienka poskytnutia príspevku je nerelevantná pre ministerstvá, ostatné ústredné orgány štátnej správy a ostatné štátne rozpočtové organizácie. Pre ostatné verejné orgány relevantné v rozsahu, v akom sa na nich nevzťahuje absolútna exekučná imunita. Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES) a to v jeho neverejnej časti dostupnej na webovom sídle ( https://ec.europa.eu/budget/edes/index_en.cfm ) . Ukončenie uplatiteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU."
    },
    {
     "id": "PSK-MIRRI-030-2026-ITI-EFRR",
@@ -481,7 +539,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3811",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je podpora realizácie projektov zameraných na zvýšenie odolnosti územia voči klimatickým zmenám, zlepšenie hospodárenia s vodou, zabezpečenie prístupu k bezpečnej pitnej vode a rozvoj infraštruktúry na odvádzanie a čistenie odpadových vôd v obciach a aglomeráciách do 2 000 ekvivalentných obyvateľov v dobiehajúcich regiónoch. Výzva zároveň podporuje obnovu prirodzeného kolobehu vody v krajine a zvyšovanie kvality životného prostredia. Výzva je určená na výstavbu, rekonštrukciu a modernizáciu infraštruktúry zameranej na adaptáciu územia voči nepriaznivým prírodným podmienkam , ktoré prispejú k obnove kolobehu vody v území, vrátane sprievodných technických riešení, výstavbu stokove Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy. Príloha ŽoNFP: Plnomocenstvo osoby konajúcej v mene žiadateľa na zastupovanie splnomocniteľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Slovensko [1] (ak relevantné). V prí Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: Overenie prostredníctvom: integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní , resp. Register predinsolvenčných, likvidačný Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509 [1] ) [1] Nariadenie Európskeho parlamentu a Rady (EÚ, Euratom) 2024/2509 . Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Poznámka: Nerelevantné pre ministerstvá, ostatné ústredné orgány štátnej správy a ostatné štátne rozpočtové organizácie. Pre ostatné verejné orgány relevantné v rozsahu, v akom sa na nich nevzťahuje absolútna exekučná imunita. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo zoznamu odsúdených právnických osôb vedenom Generálnou prokuratúrou verejne dostupnom v elektronickej podobe na stránke: https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob ."
    },
    {
     "id": "PSK-MIRRI-020-2024-ITI-EFRR",
@@ -491,7 +550,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3631",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je: podpora adekvátneho ohodnotenia analyticko-strategických kapacít pri tvorbe, implementácii, hodnotení a monitorovaní plánovacích dokumentov a politík miestnych a regionálnych samospráv vrátane podpory celoživotného vzdelávania zamestnancov samosprávy a podpora vytvorenia vhodných podmienok pre zvýšenie kvality verejných politík a odolnosť demokracie prostredníctvom podpory tvorby a rozvoja funkčných a udržateľných komunít. Všetky opatrenia majú vzájomne synergický efekt vo vzťahu k zvyšovaniu kvality života obyvateľov v regiónoch Oprávneným územím je celé územie SR (menej aj viac rozvinutý región). Na podporu v rámci výzvy sú oprávnené len projekty, ktoré boli schválené vo f Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Príloha ŽoNFP: a. Zmluva o zriadení, zakladateľská zmluva, resp. iná listina preukazujúca zriadenie právnickej osoby (relevantné pre združenia obcí, záujmové združenie právnických osôb, rozpočtovú alebo príspevkovú organizáciu zriadenú orgánom územnej samosprávy). Ak v mene oprávneného žiadateľa koná splnomocnená osoba, žiadateľ priloží ak Podmienka, že žiadateľ / partner má schválený program rozvoja a príslušnú územnoplánovaciu dokumentáciu v súlade s ustanovením § 7 ods. 8 a § 8 ods. 6/ § 8a ods. 7 zákona č. 539/2008 Z. z. o podpore regionálneho rozvoja Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 7.3 Spôsob realizácie aktivít projektu Ak je uznesenie o schválení programu rozvoja mesta/kraja (programu hospodárskeho a sociálneho rozvoja mesta/kraja) a príslušnej územnoplánovacej dokumentácie zverejnené na webovom sídle žiadateľa/partnera, žiadateľ túto informáciu uvedie vo forumlári ŽoNFP, časť 7. 3 s presným a aktuálnym odkazom na webové sídlo, na ktorom je uvedené uznesenie zverejnené. V prípade, že žiadateľ Podmienka, že voči žiadateľovi / partnerovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom: - Integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní (ďalej aj “Insolvenčný register”), resp. Podmienka, že žiadateľ / partner nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm Ukončenie uplatniteľnosti PPP : Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU . Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi / partnerovi Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa: Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Poznámka: Pre subjekty územnej samosprávy a ostatné verejné orgány je podmienka relevantná v rozsahu, v akom sa na nich nevzťahuje absolútna exekučná imunita. Podmienka, že žiadateľ / partner, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo Z oznamu právoplatne odsúdených právnických osôb vedenom Generálnou prokuratúrou na webovej adrese https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob . Ukončenie uplatniteľnosti P"
    },
    {
     "id": "PSK-MIRRI-015-2024-ITI-EFRR",
@@ -501,7 +561,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3550",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je zameraná na podporu zdravého životného štýlu a aktívneho trávenia voľného času prostredníctvom budovania infraštruktúry pre základnú športovú prípravu, amatérske športovanie a infraštruktúry určenej na podmienky širokej športovej aj laickej verejnosti. V rámci výzvy sú oprávnené predovšetkým nasledovné typy akcií : rekonštrukcia a výstavba ihrísk, viacúčelových športových areálov a športových a telovýchovných objektov; rekonštrukcia a tvorba športovo oddychových zón; rekonštrukcia a výstavba športovej infraštruktúry a rekreačných cyklotrás (oddychové miesta, cyklistické stojany, značenie, nabíjacie stanice a pod.) slúžiacej pre verejnosť v súlade s PUM; revitalizácia regionálnej špo Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy. Príloha ŽoNFP: Plnomocenstvo na zastupovanie žiadateľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Slovensko [1] (ak relevantné). V prípade nerelevantnosti žiadateľ túto prí Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia [1] a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: - Integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní (ďalej len „Insolvenčný register”, resp. - Insolvenčný register, kt Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa :: Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU Poznámka: Nerelevantné pre ministerstvá, ostatné ústredné orgány štátnej správy a ostatné štátne rozpočtové organizácie. Pre ostatné verejné orgány relevantné v rozsahu, v akom sa na nich nevzťahuje absolútna exekučná imunita. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo zoznamu odsúdených právnických osôb vedenom Generálnou prokuratúrou verejne dostupnom v elektronickej podobe na stránke https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob . U Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti dostupnej na webovom sídle: https://ec.europa.eu/budget/edes/index_en.cfm Ukončenie uplatniteľnosti PPP : Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU . Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Spôsob overenia zo strany poskytovateľa: Na základe informácií zverejnených EK na https://competition-policy.ec.europa.eu/state-aid/procedures/recovery-unlawful-aid_en alebo Protimonoplným úradom SR na https://www.antimon.gov.sk/rozhodnutia-europskej-komisie-vratenie-pomoci/?csrt=9484630186210948965 . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU."
    },
    {
     "id": "PSK-MIRRI-014-2024-ITI-EFRR",
@@ -511,7 +572,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3547",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je určená na aktivity zamerané na zvyšovanie kvality života v regiónoch s cieľom zachovania, ochrany, obnovy a využitia potenciálu kultúrnych a prírodných aktív a cestovného ruchu. Z hľadiska tematického zamerania sa výzva člení na dve opatrenia: 5.1.5 Investície do kultúrneho a prírodného dedičstva, miestnej a regionálnej kultúry, manažmentu, služieb a infraštruktúry podporujúcich komunitný rozvoj a udržateľný cestovný ruch, 5.2.5 Investície do kultúrneho a prírodného dedičstva, miestnej a regionálnej kultúry, manažmentu, služieb a infraštruktúry podporujúcich komunitný rozvoj a udržateľný cestovný ruch. S ohľadom na územnú dimenziu je opatrenie 5.1.5 je relevantné pre mestské oblasti Podmienka, že sa voči žiadateľovi, na ktorého sa vzťahuje schéma pomoci, nenárokuje vrátenie štátnej pomoci na základe rozhodnutia EK, v ktorom bola táto štátna pomoc označená za neoprávnenú a nezlučiteľnú s vnútorným trhom Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Spôsob overenia zo strany poskytovateľa: Na základe informácií zverejnených EK na https://competition-policy.ec.europa.eu/state-aid/procedures/recovery-unlawful-aid_en alebo Protimonoplným úradom SR na https://www.antimon.gov.sk/rozhodnutia-europskej-komisie-vratenie-pomoci/?csrt=9484630186210948965 . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ za účelom preukázania splnenia tejto podmienky poskytnutia príspevku vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy. Príloha ŽoNFP: a. Plnomocenstvo na zastupovanie žiadateľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Sl Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: - Integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní (ďalej aj “Insolvenčný register), resp. - Insolvenčný register , ktorý  Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa :: Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo zoznamu odsúdených právnických osôb vedenom Generálnou prokuratúrou verejne dostupnom v elektronickej podobe na stránke https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob ;.  Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č.2024/2509) Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy . Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES). ( https://ec.europa.eu/budget/edes/index_en.cfm ) Ukončenie uplatniteľnosti PPP : Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU."
    },
    {
     "id": "PSK-MIRRI-013-2024-ITI-EFRR",
@@ -521,7 +583,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3544",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je zameraná na aktivity týkajúce sa tvorby líniovej cyklistickej infraštruktúry vrátane prvkov dopravného upokojovania a doplnkovej cyklistickej infraštruktúry (odstavné zariadenia pre bicykle). Súčasťou podporených projektov môžu byť zároveň aktivity určené na zvyšovanie povedomia o cyklodoprave a kampane na informovanie verejnosti o prínosoch cyklodopravy. Bližší popis oprávnených aktivít je uvedený v Prílohe č. 7 výzvy - Špecifiká oprávnenosti aktivít. V rámci výzvy sú oprávnené aj územia jadrových miest nad 20 tisíc obyvateľov s možným presahom do okolitých obcí do vzdialenosti cca. 5 km, resp. po najbližšiu obec. Bližšia špecifikácia oprávneného územia je uvedená v PPP č. 3 Podmie Podmienka oprávnenosti žiadateľa Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy . Príloha ŽoNFP: a. Plnomocenstvo na zastupovanie žiadateľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Slovensko [1] (ak relevantné). V prípade nerelevantnosti žiadateľ túto prílohu nepredkladá. Žiadateľ predkladá prílohu v ITMS21+ vo forme skenu podpísaného listinného originálu [2] (vo formáte .pdf). b. Zmluva o zriadení združenia obcí, zakladateľská zmluva záujmového združenia právnických osôb resp. iná lis Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: - Integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní (ďalej len „Insolvenčný register”, resp. - Insolvenčný register, ktorý  Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU.. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo zoznamu odsúdených právnických osôb vedenom Generálnou prokuratúrou verejne dostupnom v elektronickej podobe na stránke https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob . U Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy . Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ), a to v jeho neverejnej časti dostupnej na webovom sídle: ( https://ec.europa.eu/budget/edes/index_en.cfm ) Ukončenie uplatniteľnosti PPP : Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU."
    },
    {
     "id": "PSK-MIRRI-010-2024-ITI-EFRR",
@@ -531,7 +594,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3357",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je určená na zlepšenie prístupu k vzdelávaniu v základných školách, základných umeleckých školách, stredných školách, centrách voľného času a školských kluboch detí, s výnimkou súkromných škôl. Definované akcie napomáhajú podporovať rovný prístup ku kvalitnému, nesegregovanému a inkluzívnemu vzdelávaniu. Výzva je určená pre žiadateľov, ktorí realizáciou projektu riešia výstavbu, prístavbu, nadstavbu, rekonštrukciu a modernizáciu objektov školskej infraštruktúry, vrátane rozširovania ich kapacít. Výzva nie je určená pre: - žiadateľov, ktorí potrebujú riešiť energetickú efektívnosť budov školskej infraštruktúry ako samostatnú akciu, - základné školy s dvojzmennou prevádzkou v zmysle príl Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy . Príloha ŽoNFP: a. Doklad o menovaní štatutárneho orgánu školy (v prípade, ak žiadateľom je škola) b. Plnomocenstvo na zastupovanie žiadateľa súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámc Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: Overenie prostredníctvom: - integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní (ďalej aj “Insolvenčný register”) , resp. -  Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU. Poznámka: Nerelevantné pre ministerstvá, ostatné ústredné orgány štátnej správy a ostatné štátne rozpočtové organizácie. Pre ostatné verejné orgány relevantné v rozsahu, v akom sa na nich nevzťahuje absolútna exekučná imunita. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo zoznamu odsúdených právnických osôb vedenom Generálnou prokuratúrou verejne dostupnom v elektronickej podobe na stránke: https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob U Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti dostupnej na webovom sídle ( https://ec.europa.eu/budget/edes/index_en.cfm ) Ukončenie uplatniteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU."
    },
    {
     "id": "PSK-MIRRI-009-2024-ITI-EFRR",
@@ -541,7 +605,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3326",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je určená na rekonštrukciu, modernizáciu a výstavbu ciest II. a III. triedy ako aj výstavbu a modernizáciu miestnych komunikácií. Výzva, pre opatrenie 3.2.3 určená na rekonštrukciu, modernizáciu a výstavbu ciest II. a III. triedy má prioritne smerovať do ciest zlepšujúcich prístupnosť k sieti TEN-T, ciest vedúcich k terminálom integrovanej osobnej dopravy a k okresom, kde neexistuje cesta I. triedy, ako aj pridružená výstavba cyklistickej komunikácie (prechody pre chodcov, prejazdy pre cyklistov, atď.) a pešej dopravy za účelom bezpečnosti účastníkov cestnej premávky a zároveň môže zahŕňať aj rekonštrukciu samostatných mostných objektov, budovanie obchvatov miest a obcí a prestavbu kri Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu neaktuálnosti údajov evidovaných v informačných systémoch verejnej správy. Spôsob overenia zo strany poskytovateľa: - Integrácie ITMS21+ s informačným systémom Registra predinsolvenčných, likvidačných a insolvenčných konaní (ďalej aj “Insolvenčný register”), resp. - Insolvenčný register, ktorý Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatiteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU Poznámka: Podmienka poskytnutia príspevku je nerelevantná pre ministerstvá, ostatné ústredné orgány štátnej správy a ostatné štátne rozpočtové organizácie. Pre ostatné verejné orgány relevantné v rozsahu, v akom sa na nich nevzťahuje absolútna exekučná imunita. Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy. Príloha ŽoNFP: Plnomocenstvo na zastupovanie žiadateľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Slovensko [1] (ak relevantné). V prípade nerelevantnosti žiadateľ túto prí Podmienka schválenia programu rozvoja a príslušnej územnoplánovacej dokumentácie v súlade s ustanovením § 7 ods. 8 a § 8 ods. 6/ § 8a ods. 7 zákona č.539/2008 o podpore regionálneho rozvoja v znení neskorších predpisov Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Príloha ŽoNFP: Uznesenie (výpis z uznesenia) zastupiteľstva subjektu územnej samosprávy o schválení programu rozvoja obce/mesta/kraja (programu hospodárskeho a sociálneho rozvoja obce/mesta/kraja, resp. spoločného programu hospodárskeho a sociálneho rozvoja obcí) a príslušnej územnoplánovacej dokumentácie. V prípade, že žiadateľ - subjekt územnej samosprávy nemá schválený územný plán, pretože mu táto povinnosť nevyplýva z l Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa: Overenie údajov prostredníctvom údajov zo zoznamu odsúdených právnických osôb vedenom Generálnou prokuratúrou verejne dostupnom v elektronickej podobe na stránke https://esluzby.genpro.gov.sk/zoznam-odsudenych-pravnickych-osob .  Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Bez osobitnej prílohy. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ( https://ec.europa.eu/budget/edes/index_en.cfm ) Ukončenie uplatiteľnosti PPP: Až do skončenia doby udržateľnosti projektu - v zmysle čl. 65 NSU."
    },
    {
     "id": "PSK-MIRRI-008-2024-ITI-EFRR",
@@ -551,7 +616,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=2958",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Výzva je určená na podporu projektov, ktorých cieľom je zabezpečiť obyvateľstvu kvalitné životné prostredie v sídlach (posilnenie biodiverzity) , a/alebo projektov, ktoré majú aj estetickú funkciu . Ťažisko projektov musí predstavovať tvorba a/alebo posilnenie prvkov zelenej a/alebo modrej infraštruktúry . V rámci výzvy je oprávnený nasledovný typ akcie : podpora budovania prvkov zelenej a modrej infraštruktúry v obciach a mestách. Oprávneným územím je celé územie SR. Na podporu v rámci výzvy sú oprávnené sú len tie projekty, ktoré boli schválené vo forme projektového zámeru integrovanej územnej investície (ďalej aj „PZ IÚI“) Radou partnerstva alebo Kooperačnou radou UMR. Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – tab. 15 Čestné vyhlásenie žiadateľa , že žiadateľ nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie alebo trest zákazu účasti vo verejnom obstarávaní podľa osobitného pr Podmienka, že voči žiadateľovi nie je vyhlásený konkurz ani povolená reštrukturalizácia a nie je v likvidácii Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Žiadateľ za účelom preukázania splnenia tejto podmienky poskytnutia príspevku nepredkladá samostatnú prílohu ŽoNFP, ale jej splnenie preukazuje formou čestného vyhlásenia – tab. 15 ŽoNFP , že voči žiadateľovi nie je vedené konkurzné konanie, reštrukturalizačné konanie, nie je v konkurze alebo v reštrukturalizácii. Poznámka: V prípade nesplnenia PPP na základe údajov evidovaných v informačných systémoch verejnej správy bude žiadateľovi umožnené preukázať splnenie PPP príslušným dokladom preukazujúcim jej splnenie – napr. z dôvodu n Podmienka zákazu vedenia výkonu rozhodnutia voči žiadateľovi Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Formulár ŽoNFP – tab. 15 Čestné vyhlásenie žiadateľa , že voči žiadateľovi nie je vedený výkon rozhodnutia, ktorého predmetom je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 2 000 Eur (ak relevantné). Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom overenia údajov vo formulári ŽoNFP a overenie údajov a informácií na webovom sídle: www.cre.sk . Ukončenie uplatniteľnosti PPP : Do skončenia konania o ŽoN Podmienka, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle článku 137 nariadenia č. 2024/2509) Žiadosť o NFP: Forma preukázania zo strany žiadateľa : Formulár ŽoNFP - tab. 15 Čestné vyhlásenie žiadateľa, že žiadateľ nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt. Spôsob overenia zo strany poskytovateľa : Overenie prostredníctvom údajov v Systéme včasného odhaľovania rizika a vylúčenia (EDES), a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm Ukončenie uplatniteľnosti PPP : Do skončenia konania o ŽoNFP  Podmienka oprávnenosti žiadateľa Podmienka oprávnenosti žiadateľa je splnená, ak je zároveň uznesenie RP/KR UMR o schválení PZ IÚI účinné v deň predloženia ŽoNFP prostredníctvom ITMS21+, a to aj v prípade, ak lehota účinnosti uznesenia uplynie počas doby konania o ŽoNFP. Žiadosť o NFP: Forma preukázania zo strany žiadateľa: Formulár ŽoNFP – časť 1 Identifikácia žiadateľa Žiadateľ vypĺňa časť 1 Identifikácia žiadateľa v rámci formuláru ŽoNFP a relevantné prílohy. Príloha ŽoNFP: a. Plnomocenstvo na zastupovanie žiadateľa v súvislosti s poskytnutím finančných prostriedkov z nenávratného finančného príspevku v rámci Programu Slovensko [1] (ak relevantné). V prípade nerelevantnosti žiadateľ túto "
    },
    {
     "id": "PSK-MH-013-2026-DV-EFRR",
@@ -561,7 +627,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3807",
     "deadline": "2027-01-15",
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy je podpora projektov priemyselného výskumu a experimentálneho vývoja realizovaných s cieľom vývoja kritických technológií v celej EÚ alebo ochrany a posilnenia ich príslušných hodnotových reťazcov v niektorom z odvetví vymedzených v rámci príslušnej právnej úpravy týkajúcej sa zriadenia Platformy strategických technológií pre Európu (ďalej aj „platforma STEP“) a z toho vyplývajúce zvýšenie podnikových výdavkov na predmetné aktivity. Zámerom výzvy je podporiť zvýšenie miery zapojenia súkromného sektora do výskumno – vývojových a inovačných aktivít, podporiť v podnikoch realizáciu daných aktivít a stimulovať spoluprácu podnikov s výskumnými organizáciami a podnikmi navzájom. Podpo V rámci tejto výzvy sú oprávnenými žiadateľmi fyzické alebo právnické osoby oprávnené na podnikanie podľa § 2 ods. 2 písm. a) až c) zákona č. 513/1991 Zb. Obchodný zákonník v znení neskorších predpisov, t. j.: · osoby zapísané v Obchodnom registri, · osoby, ktoré podnikajú na základe živnostenského oprávnenia, · osoby, ktoré podnikajú na základe iného než živnostenského oprávnenia podľa osobitných predpisov [1] , ktoré sú zároveň: a) registrované na území Slovenskej republiky, a od vzniku ktorých ku dňu predloženia ŽoNFP uplynulo minimálne 12 mesiacov a súčasne b) najneskôr k termínu predloženia ŽoNFP držiteľom platného osvedčenia o spôsobilosti vykonávať činnosti v oblasti výskumu a vývoja  § Voči žiadateľovi ani partnerovi nesmie byť vyhlásený konkurz. § Voči žiadateľovi ani partnerovi nesmie byť povolená reštrukturalizácia . § Žiadateľ ani partner nesmie byť v likvidácii . PPP sa vzťahuje aj na konania začaté a neukončené podľa zákona č. 328/1991 Zb. o konkurze a vyrovnaní v znení neskorších predpisov, ktorý bol účinný pred zákonom č. 7/2005 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Upozorňujeme, že podmienka nie je splnená v prípade zastavenia konkurzného konania pre nedostatok majetku žiadateľa/partnera alebo zrušenia konkurzu pre nedostatok majetku žiadateľa/partnera . Upozornenie: Podmienka sa nevzťahuje na Podmienka, že žiadateľ ani partner, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia PO, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní Žiadateľ ani partner, ktorý je právnickou osobou, nemôže mať právoplatným rozsudkom uložený niektorý z nasledujúcich trestov : trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby, trest zákazu prijímať pomoc a podporu poskytovanú z fondov Európskej únie, trest zákazu činnosti v súlade so zameraním projektu a podmienkami  Žiadateľ ani partner nie je evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt [1] . Odporúčame žiadateľom/partnerom oboznámiť sa v kontexte tejto PPP so znením dokumentu Informácia pre žiadateľov o nenávratný finančný príspevok, resp. o príspevok zverejneným na webovej stránke: https://www.olaf.vlada.gov.sk//system-vcasneho-odhalovania-rizika-a-vylucenia-edes/ . Forma preukázania splnenia PPP zo strany žiadateľa v konaní o ŽoNFP: - formulár ŽoNFP (časť 1. Identifikácia žiadateľa, časť 2. Identifikácia partnera) Spôsob overenia splnenia PPP zo strany poskytovateľa v konaní o ŽoNFP: - formulár ŽoNFP (časť 1. Identifikácia žiadateľa, časť 2. Ide"
    },
    {
     "id": "PSK-MD-002-2024-ITI-EFRR",
@@ -571,7 +638,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3304",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Forma a podoba preukázania : Nevyžaduje sa Spôsob overenia : Systém včasného odhaľovania rizika a vylúčených subjektov ( https://ec.europa.eu/budget/edes/index_en.cfm ) Ukončenie uplatniteľnosti PPP: Podmienka sa bude overovať v konaní o žiadosti a je potrebné ju plniť kontinuálne do skončenia doby udržateľnosti projektu. Podmienka oprávnenosti žiadateľa /partnera V rámci tejto výzvy sú oprávnení žiadatelia /partneri: a) mestá a obce, ktoré prevádzkujú dráhovú MHD alebo dopravné podniky so 100 % účasťou mesta zabezpečujúce dráhovú dopravu MHD (napr. Košice, Prešov, Žilina a Banská Bystrica), b) mestá, obce alebo subjekty so 100% účasťou mesta/obce s vlastníckym alebo obdobným majetkoprávnym vzťahom k infraštruktúre VOD (pozn. nájomná zmluva, vecné bremeno), c) VÚC, mestá a obce, ktoré zabezpečujú dopravu na základe účinnej Zmluvy o dopravných službách vo verejnom záujme (ZoDSVZ) [1] s dopravnou spoločnosťou podľa písm. e), d) združenie obcí podľa zákona č. 369/1990 Zb. o obecnom zriadení, e) obchodné spoločno NFP nie je možné poskytnúť žiadateľovi /partnerovi, voči ktorému je nárokované vrátenie štátnej pomoci na základe rozhodnutia Európskej komisie, v ktorom bola táto štátna pomoc označená za neoprávnenú a nezlučiteľnú s vnútorným trhom. Forma a podoba preukázania : Nevyžaduje sa Spôsob overenia : Formulár ŽoNFP Informácie o vymáhaní štátnej pomoci označenej za neoprávnenú a nezlučiteľnú s vnútorným trhom, ktoré sú verejne dostupné na webovom sídle: https://ec.europa.eu/competition-policy/state-aid/procedures/recovery-unlawful-aid_en Ukončenie uplatniteľnosti PPP: PPP musí trvať (byť naplnená) kontinuálne od jej prvého overenia (splnenia), počas realizácie projektu, ako aj počas obdobia udržate Voči žiadateľovi /partnerovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku, ani vedený iný výkon rozhodnutia podľa osobitných predpisov, predmetom ktorého je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia v sume vyššej ako 10 000 EUR . Pre účely posúdenia splnenia tejto PPP je rozhodujúca skutočnosť, či vymáhaný nárok (istina vrátane príslušenstva) a trovy konania súvisiace s výkonom rozhodnutia boli najneskôr ku dňu predloženia/doplnenia ŽoNFP uhradené. Voči žiadateľovi /partnerovi tiež nesmie byť vedený výkon rozhodnutia na plnenie i Zastavenie konkurzného konania pre nedostatok majetku žiadateľa /partnera alebo zrušenie konkurzu pre nedostatok majetku žiadateľa predstavuje nesplnenie predmetnej PPP. Forma a podoba preukázania : Nevyžaduje sa Spôsob overenia : ITMS (resp. https://ru.justice.sk/ru-verejnost-web/pages/searchKonanie.xhtml?query ) Integračná akcia „Získanie informácie o konkurzných a reštrukturalizačných konaniach“ Ak preukázanie tejto podmienky poskytnutia príspevku nie je možné prostredníctvom integračnej akcie, tak SO priamo bez súčinnosti žiadateľa /partnera overí jej splnenie prostredníctvom overenia údajov a informácií v Obchodnom vestníku, ktorý je informačným systémom verejnej správy v súlade so záko"
    },
    {
     "id": "PRH-MPRV-006-2026-DV-ENRAF",
@@ -581,7 +649,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3849",
     "deadline": "2026-12-31",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Cieľom výzvy sú aktivity vedúce k zvýšeniu konkurencieschopnosti sektora v oblasti spracovania produktov akvakultúry, zvýšeniu výrobnej kapacity a pridanej hodnoty výroby, zvýšeniu spotreby rýb a produktov akvakultúry, zníženiu transakčných nákladov akvakultúrnych subjektov, posilneniu konkurencieschopnosti a odolnosti spracovateľských podnikov, Realizácia projektov bude mať za následok zvýšenie konkurencieschopnosti sektora v oblasti spracovania rýb a zvýšenie výrobnej kapacity a pridanej hodnoty výroby. Znižovaním energetickej náročnosti spracovateľského procesu a nadväzujúcich činností dôjde k plneniu environmentálnych cieľov EÚ a SR. Využitím obnoviteľných zdrojov energií bude posilnená  Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi: Fyzické osoby (ďalej len „FO“) a právnické osoby (ďalej len „PO“) (subjekty s podnikateľskou históriou v čase predloženia ŽoNFP); Ostatné subjekty verejnej správy a územnej samosprávy; mimovládne neziskové organizácie; samostatne hospodáriaci roľníci (ďalej len „SHR“); Obchodné spoločnosti podnikajúce v zmysle Obchodného zákonníka. Upozorňujeme žiadateľov, na správnosť a aktuálnosť údajov uvedených v registroch, v ktorých sú zapísaní (v závislosti od ich právnej formy) a v prípade potreby vykonali opravu/aktualizáciu údajov. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulár Žo Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt, v zmysle článku 137 a nasledujúcich nariadenia o rozpočtových pravidlách. Zároveň, upozorňujeme žiadateľov na povinnosť oboznámiť sa so znením dokumentu Informácia pre žiadateľov o nenávratný finančný príspevok, resp. o príspevok zverejnený na webovej stránke: https://www.olaf.vlada.gov.sk//system-vcasneho-odhalovania-rizika-a-vylucenia-edes/. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulár ŽoNFP , tabuľka č. 15 - Čestné vyhlásenie žiadateľa Spôsob overenia PPP zo strany poskytovateľa Poskytovateľ na o Popis PPP Žiadateľ nesmie, v súlade s čl. 63 ods. 6 NSU, ukončiť fyzickú realizáciu všetkých hlavných aktivít projektu, t. j. plne zrealizovať všetky hlavné aktivity projektu pred predložením ŽoNFP poskytovateľovi. Realizácia hlavnej aktivity projektu sa považuje za ukončenú v kalendárny deň, kedy žiadateľ kumulatívne splní nižšie uvedené podmienky: fyzicky zrealizoval hlavnú aktivitu projektu, predmet projektu bol riadne dodaný a žiadateľ ho prevzal a ak to vyplýva z charakteru plnenia, aj ho uviedol do užívania. V súlade s čl. 63 ods. 6 NSU je stanovený začiatok obdobia vzniku oprávnenosti výdavkov projektu, v rámci PRH 21-27 od 01.01.2021 do 31.12.2029. Podpora z PRH 21-27 sa neposkytne n Popis PPP Žiadateľ, ktorý si uplatňuje maximálnu intenzitu pomoci podľa prílohy III, riadku 14 nariadenia (EÚ) 2021/1139, je povinný preukázať splnenie všetkých podmienok ustanovených v uvedenom riadku prílohy III. Operáciou sa podľa prílohy III, riadku 14 nariadenia (EÚ) 2021/1139 rozumie operácia, ktorá kumulatívne spĺňa tieto podmienky je v kolektívnom záujme – prínosy operácie smerujú k sektoru akvakultúry ako celku a operácia nie je určená na podporu produkčnej, spracovateľskej alebo obchodnej činnosti jednotlivého podniku; má kolektívneho prijímateľa – žiadateľom je záujmové združenie, združenie chovateľov, organizácia výrobcov, medziodvetvová organizácia alebo iný subjekt združujúci s"
    },
    {
     "id": "PRH-MPRV-005-2026-DV-ENRAF",
@@ -591,7 +660,8 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3801",
     "deadline": "2026-12-31",
     "support": "",
-    "note": "uzávierka najbližšieho kola"
+    "note": "uzávierka najbližšieho kola",
+    "about": "Cieľom výzvy je podpora aktivít zameraných na zvýšenie hodnoty ekosystémových služieb, ktoré prinášajú akvakultúrne prevádzky a tým aj k posilneniu konkurencieschopnosti sektora. Podporované akcie výzvy: znižovanie environmentálnej stopy akvakultúry na životné prostredie, zmiernenie následkov vyvolaných klimatickou zmenou, zavádzanie inovatívnych metód v sektore akvakultúry vrátane podpory vedy a výskumu. Uvedené akcie sú smerované pre zavádzanie inovatívnych postupov a technológií a implementáciu inovačných aktivít, postupov a technológií, ktoré umožnia reagovať na potreby sektora a zároveň naplniť národné a európske ciele v sektore sladkovodnej akvakultúry. Inovácie zamerané na znižovanie  Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi: Fyzické osoby (ďalej len „FO“) a právnické osoby (ďalej len „PO“) (subjekty s podnikateľskou históriou v čase predloženia ŽoNFP a subjekty bez podnikateľskej histórie v čase predloženia ŽoNFP); Ostatné subjekty verejnej správy a územnej samosprávy; mimovládne neziskové organizácie; samostatne hospodáriaci roľníci (ďalej len „SHR“); Obchodné spoločnosti podnikajúce v zmysle Obchodného zákonníka. Upozorňujeme žiadateľov, na správnosť a aktuálnosť údajov uvedených v registroch, v ktorých sú zapísaní (v závislosti od ich právnej formy) a v prípade potreby vykonali opravu/aktualizáciu údajov. Forma preukázania splnenia PPP zo strany žiadate Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt, v zmysle článku 137 a nasledujúcich nariadenia o rozpočtových pravidlách. Zároveň, upozorňujeme žiadateľov na povinnosť oboznámiť sa so znením dokumentu Informácia pre žiadateľov o nenávratný finančný príspevok, resp. o príspevok zverejnený na webovej stránke: https://www.olaf.vlada.gov.sk//system-vcasneho-odhalovania-rizika-a-vylucenia-edes/. Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulár ŽoNFP , tabuľka č. 15 - Čestné vyhlásenie žiadateľa Spôsob overenia PPP zo strany poskytovateľa Poskytovateľ na o Popis PPP Žiadateľ nesmie, v súlade s čl. 63 ods. 6 NSU, ukončiť fyzickú realizáciu všetkých hlavných aktivít projektu, t. j. plne zrealizovať všetky hlavné aktivity projektu pred predložením ŽoNFP poskytovateľovi. Realizácia hlavnej aktivity projektu sa považuje za ukončenú v kalendárny deň, kedy žiadateľ kumulatívne splní nižšie uvedené podmienky: fyzicky zrealizoval hlavnú aktivitu projektu, predmet projektu bol riadne dodaný a žiadateľ ho prevzal a ak to vyplýva z charakteru plnenia, aj ho uviedol do užívania. V súlade s čl. 63 ods. 6 NSU je stanovený začiatok obdobia vzniku oprávnenosti výdavkov projektu, v rámci PRH 21-27 od 01.01.2021 do 31.12.2029. Podpora z PRH 21-27 sa neposkytne n"
    },
    {
     "id": "PRH-MPRV-004-2025-DV-ENRAF",
@@ -601,7 +671,203 @@
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3712",
     "deadline": null,
     "support": "",
-    "note": ""
+    "note": "",
+    "about": "Cieľom výzvy sú aktivity vedúce k efektívnemu chovu rýb, zlepšeniu životného prostredia, údržbe fariem a zabezpečeniu bezproblémového chovu rýb a zlepšovaniu welfare rýb ako aj podpora aktivít smerovaných k zlepšeniu pracovných podmienok zamestnancov. Podporované aktivity: modernizácie nevýrobných a podporných činností, zlepšovanie podmienok pre zamestnancov, obmena vozového parku - nákup áut a špeciálnych strojov s pohonom šetrnejším k životnému prostrediu, nákup ostatných zariadení, napr. ktoré slúžia na manipuláciu s rybou, Uvedené aktivity sú smerované pre dosiahnutie zlepšenia pracovných podmienok zamestnancov. Zlepšenie podmienok zamestnancov bude mať za následok zvyšovanie efektivity  Popis PPP V rámci tejto výzvy sú oprávnenými žiadateľmi: fyzické osoby (ďalej len „FO“) a právnické osoby (ďalej len „PO“) (subjekty s podnikateľskou históriou v čase predloženia ŽoNFP a subjekty bez podnikateľskej histórie v čase predloženia ŽoNFP); ostatné subjekty verejnej správy a územnej samosprávy; mimovládne neziskové organizácie; samostatne hospodáriaci roľníci (ďalej len „SHR“); obchodné spoločnosti podnikajúce v zmysle Obchodného zákonníka. Upozorňujeme žiadateľov, na správnosť a aktuálnosť údajov uvedených v registroch, v ktorých sú zapísaní (v závislosti od ich právnej formy) a v prípade potreby vykonali opravu/aktualizáciu údajov. Forma preukázania splnenia PPP zo strany žiadate Popis PPP Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt, v zmysle článku 137 a nasledujúcich nariadenia o rozpočtových pravidlách. Zároveň, upozorňujeme žiadateľov na povinnosť oboznámiť sa so znením dokumentu Informácia pre žiadateľov o nenávratný finančný príspevok, resp. o príspevok zverejnený na webovej stránke: https://www.olaf.vlada.gov.sk//system-vcasneho-odhalovania-rizika-a-vylucenia-edes Forma preukázania splnenia PPP zo strany žiadateľa Žiadateľ preukazuje splnenie PPP prostredníctvom: formulár ŽoNFP, tabuľka č. 15 - Čestné vyhlásenie žiadateľa Spôsob overenia PPP zo strany poskytovateľa Poskytovateľ na over"
+   }
+  ],
+  "mirri": [
+   {
+    "id": "https://mirri.gov.sk/wp-content/uploads/2026/11/Vyzva-c.-1_2026_SRR_v-zneni-Zmeny-c.-1-Milion-pre-male-obce.pdf",
+    "source": "mirri",
+    "title": "Výzva č. 1/2026/SRR v znení Zmeny č. 1 – Milión pre malé obce",
+    "provider": "Ministerstvo investícií (MIRRI)",
+    "url": "https://mirri.gov.sk/wp-content/uploads/2026/11/Vyzva-c.-1_2026_SRR_v-zneni-Zmeny-c.-1-Milion-pre-male-obce.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   }
+  ],
+  "mvsr": [
+   {
+    "id": "https://www.minv.sk/swift_data/source/images/vyzva-scp-2026.pdf",
+    "source": "mvsr",
+    "title": "Výzva na predkladanie žiadostí (prevencia kriminality)",
+    "provider": "Ministerstvo vnútra SR",
+    "url": "https://www.minv.sk/swift_data/source/images/vyzva-scp-2026.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva2.pdf",
+    "source": "mvsr",
+    "title": "Výzva č. II PHaZZ (hasiči)",
+    "provider": "Ministerstvo vnútra SR",
+    "url": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva2.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva3.pdf",
+    "source": "mvsr",
+    "title": "Výzva č. III PHaZZ (hasiči)",
+    "provider": "Ministerstvo vnútra SR",
+    "url": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva3.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf",
+    "source": "mvsr",
+    "title": "Výzva č. IV 2026 - Inštitút samosprávy (hasiči)",
+    "provider": "Ministerstvo vnútra SR",
+    "url": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   }
+  ],
+  "mksr": [
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M61ETSJRP6DFHPZJT7630Z5H.pdf",
+    "source": "mksr",
+    "title": "1.3 Aktivity kultúrnej politiky a edičnej činnosti v oblasti ochrany pamiatkového fondu",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M61ETSJRP6DFHPZJT7630Z5H.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M61FPHAXPK1R1HZBDXKZ3R67.pdf",
+    "source": "mksr",
+    "title": "2.1 Živá kultúra",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M61FPHAXPK1R1HZBDXKZ3R67.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M61FS560JQPS25ASWVZ5Q4EF.pdf",
+    "source": "mksr",
+    "title": "2.4 Neformálne vzdelávanie a výskum",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M61FS560JQPS25ASWVZ5Q4EF.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M61FQE9GNF9ANN96E6P5RPNA.pdf",
+    "source": "mksr",
+    "title": "2.2 Vydavateľská a publikačná činnosť",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M61FQE9GNF9ANN96E6P5RPNA.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf",
+    "source": "mksr",
+    "title": "2.5 Fyzická debarierizácia",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
+    "source": "mksr",
+    "title": "2.5 Fyzická debarierizácia - dodatok č. 1",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.culture.gov.sk/storage/library/documents/01M61FRBQ488EZDZJTD61EGBVP.pdf",
+    "source": "mksr",
+    "title": "2.3 Periodická tlač (noviny a časopisy)",
+    "provider": "Ministerstvo kultúry SR",
+    "url": "https://www.culture.gov.sk/storage/library/documents/01M61FRBQ488EZDZJTD61EGBVP.pdf",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   }
+  ],
+  "fpu": [
+   {
+    "id": "https://www.fpu.sk/sk/vyzvy/vyzva-c-1-2027/",
+    "source": "fpu",
+    "title": "Fond na podporu umenia: Výzva č. 1/2027",
+    "provider": "Fond na podporu umenia",
+    "url": "https://www.fpu.sk/sk/vyzvy/vyzva-c-1-2027/",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.fpu.sk/sk/vyzvy/vyzva-c-2-2027/",
+    "source": "fpu",
+    "title": "Fond na podporu umenia: Výzva č. 2/2027",
+    "provider": "Fond na podporu umenia",
+    "url": "https://www.fpu.sk/sk/vyzvy/vyzva-c-2-2027/",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/",
+    "source": "fpu",
+    "title": "Fond na podporu umenia: Výzva č. 3/2027",
+    "provider": "Fond na podporu umenia",
+    "url": "https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/",
+    "source": "fpu",
+    "title": "Fond na podporu umenia: Výzva č. 4/2027",
+    "provider": "Fond na podporu umenia",
+    "url": "https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
+   },
+   {
+    "id": "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/",
+    "source": "fpu",
+    "title": "Fond na podporu umenia: Výzva č. 5/2027",
+    "provider": "Fond na podporu umenia",
+    "url": "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/",
+    "deadline": null,
+    "support": "",
+    "note": "termín overte",
+    "about": ""
    }
   ]
  },
@@ -609,6 +875,358 @@
   "itms": {
    "count": 1,
    "date": "2026-12-10"
+  }
+ },
+ "ratings": {
+  "https://envirofond.sk/oblast-i-2026/": {
+   "group": "mozno",
+   "topic": "Iné",
+   "why": "Skratka nehovorí, čo sa podporuje; overte oblasť a oprávnené činnosti."
+  },
+  "https://envirofond.sk/program-obnovy-dediny-2026/": {
+   "group": "ano",
+   "topic": "Životné prostredie",
+   "why": "Program obnovy dediny je určený priamo obciam, vhodný aj na menšie projekty."
+  },
+  "https://envirofond.sk/vody-vyzva-c-b1-2026/": {
+   "group": "mozno",
+   "topic": "Voda a odpady",
+   "why": "Voda a kanalizácia; dáva zmysel, ak obec má alebo buduje takúto infraštruktúru."
+  },
+  "https://envirofond.sk/zvysovanie-energetickej-ucinnosti-l-2026/": {
+   "group": "ano",
+   "topic": "Budovy a energie",
+   "why": "Zateplenie a úspora energie v obecných budovách."
+  },
+  "https://envirofond.sk/odpady-2026/": {
+   "group": "ano",
+   "topic": "Voda a odpady",
+   "why": "Odpadové hospodárstvo je povinnosť každej obce."
+  },
+  "https://envirofond.sk/environmentalna-vychova-vzdelavanie-a-propagacia-2026/": {
+   "group": "ano",
+   "topic": "Životné prostredie",
+   "why": "Menšie projekty environmentálnej výchovy, zvládne aj malá obec."
+  },
+  "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/": {
+   "group": "nie",
+   "topic": "Budovy a energie",
+   "why": "Určené podnikom."
+  },
+  "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/": {
+   "group": "nie",
+   "topic": "Šport",
+   "why": "Športové haly s ľadovou plochou sú pre malú obec privysoká investícia."
+  },
+  "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/": {
+   "group": "ano",
+   "topic": "Budovy a energie",
+   "why": "Obnova verejných budov z Modernizačného fondu; náročnejšia príprava."
+  },
+  "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/": {
+   "group": "mozno",
+   "topic": "Budovy a energie",
+   "why": "Hybridná výzva; overte, či a za akých podmienok môže žiadať obec."
+  },
+  "https://www.unsk.sk/zobraz/obsah/86013": {
+   "group": "mozno",
+   "topic": "Sociálne a zdravie",
+   "why": "Len ak obec vykonáva akreditované opatrenia ochrany detí."
+  },
+  "PSK-UV-016-2026-DV-ESF+": {
+   "group": "mozno",
+   "topic": "Sociálne a zdravie",
+   "why": "Len pre obce s výrazným podielom obyvateľov z rómskych komunít."
+  },
+  "PSK-UV-015-2026-DV-EFRR": {
+   "group": "mozno",
+   "topic": "Sociálne a zdravie",
+   "why": "Len pre obce zapísané v Atlase rómskych komunít."
+  },
+  "PSK-SIEA-008-2025-DV-EFRR": {
+   "group": "nie",
+   "topic": "Budovy a energie",
+   "why": "Zamerané na podniky."
+  },
+  "PSK-SIEA-007-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Budovy a energie",
+   "why": "Úspora energie vo verejných budovách, vhodné pre obecný úrad či kultúrny dom."
+  },
+  "PSK-MZP-044-2026-DV-EFRR": {
+   "group": "mozno",
+   "topic": "Voda a odpady",
+   "why": "Centrum opätovného použitia, zmysel má skôr spoločne s okolitými obcami."
+  },
+  "PSK-MZP-042-2026-DV-EFRR": {
+   "group": "mozno",
+   "topic": "Životné prostredie",
+   "why": "Len ak je v území chránená časť prírody so schváleným dokumentom."
+  },
+  "PSK-MZP-038-2025-DV-KF": {
+   "group": "nie",
+   "topic": "Životné prostredie",
+   "why": "Zásahy na vodných tokoch zvyčajne robí správca toku."
+  },
+  "PSK-MZP-034-2025-DV- KF": {
+   "group": "mozno",
+   "topic": "Životné prostredie",
+   "why": "Zníženie prašnosti a emisií; overte, ktorý zdroj znečistenia by obec riešila."
+  },
+  "PSK-MZP-033-2025-DV-EFRR": {
+   "group": "mozno",
+   "topic": "Životné prostredie",
+   "why": "Zníženie prašnosti a emisií; overte, ktorý zdroj znečistenia by obec riešila."
+  },
+  "PSK-MZP-028-2024-ITI-EFRR": {
+   "group": "nie",
+   "topic": "Voda a odpady",
+   "why": "Určené subjektom, ktoré podnikajú v recyklácii."
+  },
+  "PSK-MZP-023-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Voda a odpady",
+   "why": "Triedený zber odpadu v obci, podmienkou je integrovaný územný plán regiónu."
+  },
+  "PSK-MZP-022-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Životné prostredie",
+   "why": "Výsadba zelene a biokoridory, uskutočniteľné aj v malej obci."
+  },
+  "PSK-MZP-021-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Životné prostredie",
+   "why": "Vodozádržné opatrenia a ochrana pred prívalovými dažďami."
+  },
+  "PSK-MZP-020-2024-ITI-EFRR": {
+   "group": "nie",
+   "topic": "Voda a odpady",
+   "why": "Určené aglomeráciám nad 2000 ekvivalentných obyvateľov."
+  },
+  "PSK-MZP-019-2024-IUI-EFRR": {
+   "group": "ano",
+   "topic": "Voda a odpady",
+   "why": "Kanalizácia a čistenie odpadových vôd v obciach do 2000 obyvateľov."
+  },
+  "PSK-MZP-018-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Voda a odpady",
+   "why": "Kompostéry pre domácnosti, jednoduchý a dostupný projekt."
+  },
+  "PSK-MZP-002-2023-DV-KF": {
+   "group": "mozno",
+   "topic": "Voda a odpady",
+   "why": "Kanalizácia a ČOV; overte, či sa vzťahuje na územie obce."
+  },
+  "PSK-MZP-001-2023-DV-EFRR": {
+   "group": "mozno",
+   "topic": "Voda a odpady",
+   "why": "Kanalizácia a ČOV; overte, či sa vzťahuje na územie obce."
+  },
+  "PSK-MZ-002-2024-IUI-EFRR": {
+   "group": "nie",
+   "topic": "Sociálne a zdravie",
+   "why": "Centrá zdravotnej starostlivosti sa budujú vo väčších sídlach."
+  },
+  "PSK-MSVVM-045-2026-DV-EFRR": {
+   "group": "nie",
+   "topic": "Školstvo",
+   "why": "Vzdelávanie pre technologické odvetvia, nie pre obec."
+  },
+  "PSK-MPSVR-075-2026-DV-EFRR": {
+   "group": "mozno",
+   "topic": "Sociálne a zdravie",
+   "why": "Zariadenie pre deti do 3 rokov, ak je v obci dopyt."
+  },
+  "PSK-MPSVR-065-2025-DV-EFRR": {
+   "group": "nie",
+   "topic": "Sociálne a zdravie",
+   "why": "Určené centrám pre deti a rodiny."
+  },
+  "PSK-MPSVR-053-2024-ITI-EFRR": {
+   "group": "mozno",
+   "topic": "Sociálne a zdravie",
+   "why": "Sociálna infraštruktúra, najmä pre marginalizované komunity."
+  },
+  "PSK-MIRRI-986-2026-TP-EFRR": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Len pre mesto Prešov."
+  },
+  "PSK-MIRRI-972-2025-TP-EFRR": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Len pre mestá s udržateľným mestským rozvojom."
+  },
+  "PSK-MIRRI-923-2024-TP-EFRR": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Len pre mestá s udržateľným mestským rozvojom."
+  },
+  "PSK-MIRRI-619-2024-ITI-EFRR": {
+   "group": "mozno",
+   "topic": "Iné",
+   "why": "Práca s dátami vo verejnej správe, pre malú obec náročné."
+  },
+  "PSK-MIRRI-613-2024-ITI-EFRR": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Inovačné partnerstvá pre združenia a podniky."
+  },
+  "PSK-MIRRI-032-2026-DV-EFRR": {
+   "group": "ano",
+   "topic": "Cesty a verejný priestor",
+   "why": "Miestne cesty v obciach do 1000 obyvateľov, presne pre veľkosť Tupej."
+  },
+  "PSK-MIRRI-030-2026-ITI-EFRR": {
+   "group": "mozno",
+   "topic": "Voda a odpady",
+   "why": "Vodná odolnosť v rámci mestského územia; overte, či doň obec patrí."
+  },
+  "PSK-MIRRI-020-2024-ITI-EFRR": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Kapacity pre riadenie území mestského rozvoja."
+  },
+  "PSK-MIRRI-015-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Šport",
+   "why": "Ihriská, športoviská a cyklotrasy; podľa regionálneho plánu."
+  },
+  "PSK-MIRRI-014-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Kultúra a pamiatky",
+   "why": "Kultúra, dedičstvo a cestovný ruch; vhodné pre obecné objekty."
+  },
+  "PSK-MIRRI-013-2024-ITI-EFRR": {
+   "group": "mozno",
+   "topic": "Cesty a verejný priestor",
+   "why": "Cyklotrasa dáva zmysel najmä spolu so susednými obcami."
+  },
+  "PSK-MIRRI-010-2024-ITI-EFRR": {
+   "group": "mozno",
+   "topic": "Školstvo",
+   "why": "Len ak obec zriaďuje školu alebo škôlku."
+  },
+  "PSK-MIRRI-009-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Cesty a verejný priestor",
+   "why": "Modernizácia miestnych komunikácií; overte územnú podmienku."
+  },
+  "PSK-MIRRI-008-2024-ITI-EFRR": {
+   "group": "ano",
+   "topic": "Životné prostredie",
+   "why": "Zeleň a vodné prvky v obci."
+  },
+  "PSK-MH-013-2026-DV-EFRR": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Priemyselný výskum pre firmy."
+  },
+  "PSK-MD-002-2024-ITI-EFRR": {
+   "group": "nie",
+   "topic": "Cesty a verejný priestor",
+   "why": "Najmä pre mestá a obce s dráhovou dopravou."
+  },
+  "PRH-MPRV-006-2026-DV-ENRAF": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Pre spracovateľov rýb."
+  },
+  "PRH-MPRV-005-2026-DV-ENRAF": {
+   "group": "nie",
+   "topic": "Životné prostredie",
+   "why": "Pre chovateľov rýb."
+  },
+  "PRH-MPRV-004-2025-DV-ENRAF": {
+   "group": "nie",
+   "topic": "Iné",
+   "why": "Pre firmy v rybnom hospodárstve."
+  },
+  "https://mirri.gov.sk/wp-content/uploads/2026/11/Vyzva-c.-1_2026_SRR_v-zneni-Zmeny-c.-1-Milion-pre-male-obce.pdf": {
+   "group": "ano",
+   "topic": "Cesty a verejný priestor",
+   "why": "Podľa názvu program pre malé obce; prečítajte si podmienky ako prvé."
+  },
+  "https://www.minv.sk/swift_data/source/images/vyzva-scp-2026.pdf": {
+   "group": "mozno",
+   "topic": "Bezpečnosť a hasiči",
+   "why": "Prevencia kriminality, napríklad kamery; overte tohtoročný termín."
+  },
+  "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva2.pdf": {
+   "group": "ano",
+   "topic": "Bezpečnosť a hasiči",
+   "why": "Dotácie pre dobrovoľné hasičské zbory, ak obec zbor má."
+  },
+  "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva3.pdf": {
+   "group": "ano",
+   "topic": "Bezpečnosť a hasiči",
+   "why": "Dotácie pre dobrovoľné hasičské zbory, ak obec zbor má."
+  },
+  "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf": {
+   "group": "mozno",
+   "topic": "Iné",
+   "why": "Výzva pre inštitút samosprávy; overte, či môže žiadať obec."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M61ETSJRP6DFHPZJT7630Z5H.pdf": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Aktivity okolo pamiatok, ak má obec čo propagovať."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M61FPHAXPK1R1HZBDXKZ3R67.pdf": {
+   "group": "ano",
+   "topic": "Kultúra a pamiatky",
+   "why": "Podpora kultúrnych podujatí, dostupné aj pre malú obec."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M61FS560JQPS25ASWVZ5Q4EF.pdf": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Neformálne vzdelávanie a výskum v kultúre."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M61FQE9GNF9ANN96E6P5RPNA.pdf": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Vydávanie publikácií, napríklad kniha o obci."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M61FSQVDBACXRTFY6Y31DM51.pdf": {
+   "group": "ano",
+   "topic": "Budovy a energie",
+   "why": "Bezbariérový prístup do kultúrnych objektov."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M7WAHPZGQQGVGC8F03FTESKH.pdf": {
+   "group": "ano",
+   "topic": "Budovy a energie",
+   "why": "Dodatok k výzve na bezbariérový prístup."
+  },
+  "https://www.culture.gov.sk/storage/library/documents/01M61FRBQ488EZDZJTD61EGBVP.pdf": {
+   "group": "nie",
+   "topic": "Kultúra a pamiatky",
+   "why": "Noviny a časopisy, pre obec málo využiteľné."
+  },
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-1-2027/": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Umelecké projekty; podprogramy si overte vo výzve."
+  },
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-2-2027/": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Kultúra a umenie; podprogramy si overte vo výzve."
+  },
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Kultúra a umenie; podprogramy si overte vo výzve."
+  },
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Kultúra a umenie; podprogramy si overte vo výzve."
+  },
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/": {
+   "group": "mozno",
+   "topic": "Kultúra a pamiatky",
+   "why": "Kultúra a umenie; podprogramy si overte vo výzve."
   }
  }
 }

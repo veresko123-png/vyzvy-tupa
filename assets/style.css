@@ -37,3 +37,12 @@ h3 a::after{content:"";position:absolute;inset:0}
 footer{color:var(--muted);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem}
 @media(max-width:34rem){.card{flex-direction:column}.when{align-self:stretch}.stats{gap:.5rem}.stats div{padding:.6rem}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.filter{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.5rem}
+.filter button{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:.3rem .85rem;cursor:pointer}
+.filter button[aria-pressed=true]{background:#0f6b3c;border-color:#0f6b3c;color:#fff}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary h2::after{content:"▾";color:var(--muted)}
+details:not([open]) summary h2::after{content:"▸"}
+.card .why{color:var(--text);margin-top:.35rem}
+.card[hidden]{display:none}

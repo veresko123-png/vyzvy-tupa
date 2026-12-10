@@ -4,7 +4,7 @@ import unittest
 from datetime import date
 from pathlib import Path
 
-from vyzvy import core, sources
+from vyzvy import core, sources, triage
 from vyzvy.__main__ import run
 
 TODAY = date(2026, 12, 10)
@@ -79,6 +79,37 @@ class Core(unittest.TestCase):
     def test_days_left_in_slovak(self):
         self.assertEqual([core.days_left(n) for n in (0, 1, 3, 12)],
                          ["končí dnes", "ešte 1 deň", "ešte 3 dni", "ešte 12 dní"])
+
+
+class Triage(unittest.TestCase):
+    def test_rates_only_unrated_and_ignores_invalid_items(self):
+        asked = []
+
+        def ask(prompt):
+            asked.append(prompt)
+            return ('Tu je: [{"i":0,"group":"ano","topic":"Šport","why":"Pre obce."},'
+                    '{"i":1,"group":"možno","topic":"x","why":"?"}, {"i":9,"group":"ano"}]')
+
+        ratings = {"a": {"group": "nie", "topic": "Iné", "why": ""}}
+        triage.rate([call("a"), call("b", title="Ihrisko"), call("c")], ratings, ask)
+        self.assertEqual(ratings["b"], {"group": "ano", "topic": "Šport", "why": "Pre obce."})
+        self.assertEqual(sorted(ratings), ["a", "b"])
+        self.assertNotIn('"a"', asked[0])
+
+    def test_failed_answer_leaves_calls_unrated(self):
+        ratings = {}
+        triage.rate([call()], ratings, lambda prompt: "limit vyčerpaný")
+        self.assertEqual(ratings, {})
+
+    def test_page_groups_by_rating(self):
+        ratings = {"a": {"group": "nie", "topic": "Iné", "why": "<i>"},
+                   "b": {"group": "ano", "topic": "Šport", "why": "Hodí sa."}}
+        page = core.page([call("a"), call("b", title="B"), call("c", title="C")],
+                         {}, "2026-12-10", TODAY, [], ratings)
+        order = [page.index(x) for x in ("Pre vás <span>", "Skôr nie <span>", "Zatiaľ neposúdené <span>")]
+        self.assertEqual(order, sorted(order))
+        self.assertIn('data-topic="Šport"', page)
+        self.assertIn("&lt;i&gt;", page)
 
 
 class Run(unittest.TestCase):

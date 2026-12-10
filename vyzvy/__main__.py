@@ -5,10 +5,11 @@ from datetime import date
 from pathlib import Path
 
 from .core import WARN_AFTER, Call, page, visible
-from .sources import SOURCES
+from .sources import SOURCES, describe
+from .triage import rate
 
 
-def run(sources, state_path, site_dir, today):
+def run(sources, state_path, site_dir, today, triage=False):
     now = today.isoformat()
     state = (json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists()
              else {"start": now, "seen": {}, "calls": {}, "fail": {}})
@@ -33,12 +34,18 @@ def run(sources, state_path, site_dir, today):
     calls = visible(calls, today)
     for c in calls:
         state["seen"].setdefault(c.id, now)
+    ratings = state.setdefault("ratings", {})
+    if triage:
+        for c in calls:
+            if c.id not in ratings and not c.about:
+                c.about = describe(c.url)
+        rate(calls, ratings)
     site_dir.mkdir(parents=True, exist_ok=True)
     (site_dir / "index.html").write_text(
-        page(calls, state["seen"], state["start"], today, warnings), encoding="utf-8")
+        page(calls, state["seen"], state["start"], today, warnings, ratings), encoding="utf-8")
     state_path.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"výziev na stránke: {len(calls)}")
 
 
 if __name__ == "__main__":
-    run(SOURCES, Path("state.json"), Path("site"), date.today())
+    run(SOURCES, Path("state.json"), Path("site"), date.today(), "--triage" in sys.argv)

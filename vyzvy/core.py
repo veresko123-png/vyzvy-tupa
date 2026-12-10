@@ -11,7 +11,20 @@ NAMES = {
     "mfsr": "Ministerstvo financií",
     "envirofond": "Environmentálny fond",
     "nsk": "Nitriansky samosprávny kraj",
+    "mirri": "MIRRI",
+    "mvsr": "Ministerstvo vnútra",
+    "mksr": "Ministerstvo kultúry",
+    "fpu": "Fond na podporu umenia",
 }
+GROUPS = (("ano", "Pre vás"), ("mozno", "Možno"), ("nie", "Skôr nie"), ("", "Zatiaľ neposúdené"))
+SCRIPT = """
+document.querySelectorAll(".filter button").forEach(b=>b.onclick=()=>{
+const t=b.dataset.show;
+document.querySelectorAll(".filter button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+document.querySelectorAll(".card").forEach(c=>c.hidden=t!==""&&c.dataset.topic!==t);
+document.querySelectorAll("details").forEach(d=>d.open=t!==""||d.dataset.open==="1");
+});
+"""
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 CSS = (ASSETS / "style.css").read_text(encoding="utf-8")
 ERB = "data:image/gif;base64," + b64encode((ASSETS / "erb.gif").read_bytes()).decode()
@@ -28,6 +41,7 @@ class Call:
     deadline: date | None = None
     support: str = ""
     note: str = ""
+    about: str = ""
 
 
 def visible(calls, today):
@@ -54,7 +68,7 @@ def _is_new(c, seen, start, today):
     return first > start and (today - date.fromisoformat(first)).days < NEW_DAYS
 
 
-def _card(c, seen, start, today):
+def _card(c, seen, start, today, rating):
     badge = '<span class="new">NOVÉ</span>' if _is_new(c, seen, start, today) else ""
     when = ""
     if c.deadline:
@@ -62,29 +76,41 @@ def _card(c, seen, start, today):
         soon = " soon" if left <= SOON_DAYS else ""
         when = (f'<div class="when{soon}"><b>{d.day}. {d.month}. {d.year}</b>'
                 f"<span>{days_left(left)}</span></div>")
-    chips = "".join(f'<span class="chip">{escape(x)}</span>' for x in (c.support, c.note) if x)
-    return (f'<li class="card"><div class="body"><div class="tags">{badge}'
+    chips = "".join(f'<span class="chip">{escape(x)}</span>' for x in (rating.get("topic"), c.support, c.note) if x)
+    why = f'<p class="why">{escape(rating["why"])}</p>' if rating.get("why") else ""
+    return (f'<li class="card" data-topic="{escape(rating.get("topic", ""))}"><div class="body"><div class="tags">{badge}'
             f'<span class="src src-{escape(c.source)}">{escape(NAMES.get(c.source, c.source))}</span></div>'
             f'<h3><a href="{escape(c.url)}" rel="noopener">{escape(c.title)}</a></h3>'
-            f'<p>{escape(c.provider)}</p><div class="tags">{chips}</div></div>{when}</li>')
+            f'<p>{escape(c.provider)}</p>{why}<div class="tags">{chips}</div></div>{when}</li>')
 
 
-def page(calls, seen, start, today, warnings):
-    dated = sorted((c for c in calls if c.deadline), key=lambda c: c.deadline)
-    undated = sorted((c for c in calls if not c.deadline),
-                     key=lambda c: seen.get(c.id, ""), reverse=True)
-    sections = "".join(
-        f'<section><h2>{title} <span>{len(items)}</span></h2>'
-        f"<ul>{''.join(_card(c, seen, start, today) for c in items)}</ul></section>"
-        for title, items in (("Výzvy s termínom", dated), ("Bez uvedeného termínu, overte vo výzve", undated))
-        if items)
+def page(calls, seen, start, today, warnings, ratings=None):
+    ratings = ratings or {}
+    ordered = sorted(calls, key=lambda c: (c.deadline or date.max, c.title))
+    sections, counts = "", {}
+    for group, title in GROUPS:
+        items = [c for c in ordered if ratings.get(c.id, {}).get("group", "") == group]
+        counts[group] = len(items)
+        if not items:
+            continue
+        opened = group != "nie"
+        cards = "".join(_card(c, seen, start, today, ratings.get(c.id, {})) for c in items)
+        sections += (f'<details data-open="{int(opened)}"{" open" if opened else ""}>'
+                     f"<summary><h2>{title} <span>{len(items)}</span></h2></summary><ul>{cards}</ul></details>")
+    topics = sorted({r["topic"] for r in (ratings.get(c.id) for c in calls) if r})
+    buttons = "".join(
+        f'<button type="button" data-show="{escape(value)}" aria-pressed="{str(not value).lower()}">'
+        f"{escape(label)}</button>" for value, label in [("", "Všetko"), *((t, t) for t in topics)])
+    filters = f'<nav class="filter" aria-label="Téma">{buttons}</nav>' if topics else ""
+    wanted = [c for c in calls if ratings.get(c.id, {}).get("group") != "nie"]
     warn = "".join(
         f'<p class="warn">Zdroj {escape(NAMES.get(s, s))} nefunguje, jeho výzvy môžu byť neaktuálne.</p>'
         for s in warnings)
     stats = "".join(
         f"<div><b>{number}</b><span>{label}</span></div>" for number, label in (
-            (len(calls), "otvorených výziev"),
-            (sum((c.deadline - today).days <= SOON_DAYS for c in dated), "končí do 30 dní"),
+            (counts["ano"] if ratings else len(calls), "pre vás" if ratings else "otvorených výziev"),
+            (sum(bool(c.deadline) and (c.deadline - today).days <= SOON_DAYS for c in wanted),
+             "končí do 30 dní"),
             (sum(_is_new(c, seen, start, today) for c in calls), "nových za týždeň")))
     return f"""<!doctype html>
 <html lang="sk"><head><meta charset="utf-8">
@@ -100,8 +126,9 @@ def page(calls, seen, start, today, warnings):
 <div class="stats">{stats}</div>
 </div></header>
 <main class="wrap">
-{warn}{sections}
+{warn}{filters}{sections}
 </main>
-<footer class="wrap">Oprávnenosť a podmienky si vždy overte vo výzve.</footer>
+<footer class="wrap">Hodnotenie vytvorila umelá inteligencia a je len pomôcka. Oprávnenosť a podmienky si vždy overte vo výzve.</footer>
+<script>{SCRIPT}</script>
 </body></html>
 """

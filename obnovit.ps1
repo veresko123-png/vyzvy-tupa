@@ -2,7 +2,7 @@
 Set-Location $PSScriptRoot
 git pull --quiet --rebase
 if ($LASTEXITCODE) { exit 1 }
-python -m vyzvy
+python -m vyzvy --triage
 if ($LASTEXITCODE) { exit 1 }
 git add state.json
 git diff --cached --quiet

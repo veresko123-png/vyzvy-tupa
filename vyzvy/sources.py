@@ -34,6 +34,25 @@ def local_date(ms):
     return datetime.fromtimestamp(ms / 1000, timezone(timedelta(hours=2))).date()
 
 
+def describe(url):
+    if url.lower().endswith((".pdf", ".rtf", ".doc", ".docx")):
+        return ""
+    try:
+        page_html = fetch(url)
+    except OSError:
+        return ""
+    start = re.search(r"<h1[^>]*>", page_html)
+    body = re.sub(r"<(script|style)\b.*?</\1>", " ", page_html[start.start() if start else 0:], flags=re.S)
+    return text_of(body)[:1200]
+
+
+def itms_about(d):
+    parts = [d.get("cielVyzvy") or ""]
+    parts += [p.get("popisSk") or "" for p in d.get("podmienkaPoskytnutiaPrispevku") or []
+              if "žiadateľ" in (p.get("nazovSk") or "")]
+    return " ".join(text_of(p)[:700] for p in parts if p)
+
+
 def itms_call(d, today=None):
     today = today or date.today()
     applicants = [a.get("nazovSk", "") for a in d.get("ziadatel") or []]
@@ -56,7 +75,7 @@ def itms_call(d, today=None):
         (d.get("poskytovatel") or {}).get("nazov", "Program Slovensko"),
         f"https://portal.itms21.sk/vyhlasena-vyzva/?id={d['id']}", deadline,
         f"podpora najviac {float(rate):g} %" if rate else "",
-        ", ".join(notes))
+        ", ".join(notes), itms_about(d))
 
 
 def itms():
@@ -119,4 +138,54 @@ def nsk():
             for u, t in found.items()]
 
 
-SOURCES = {"itms": itms, "mfsr": mfsr, "envirofond": envirofond, "nsk": nsk}
+def yearly(source, url_for, years, href_re, text_re):
+    # nová ročná stránka môže na začiatku roka ešte chýbať
+    for year in years:
+        url = url_for(year)
+        try:
+            found = links(fetch(url), url, href_re, text_re, date.today().year)
+        except OSError:
+            continue
+        if found:
+            return found
+    raise ValueError(f"{source}: na stránke nie sú výzvy")
+
+
+def mirri():
+    year = date.today().year
+    found = yearly("mirri", lambda y: f"https://mirri.gov.sk/sekcie/regionalny-rozvoj-2/dotacie/vyzvy/{y}-2/",
+                   (year, year - 1), r"\.pdf$", r"^Výzva č")
+    return [Call(u, "mirri", re.sub(r"\s*\(PDF.*$", "", t), "Ministerstvo investícií (MIRRI)", u,
+                 note="termín overte") for u, t in found]
+
+
+def mvsr():
+    year = date.today().year
+    found = yearly("mvsr", lambda y: f"https://www.minv.sk/?vyzvy-rok-{y}",
+                   (year, year - 1), r"\.(pdf|rtf)$", r"^Výzva")
+    calls = []
+    for u, t in found:
+        area = "prevencia kriminality" if "-scp-" in u else "hasiči" if "PHaZZ" in t else ""
+        title = re.sub(r"\s*\((PDF|RTF).*$", "", t)
+        calls.append(Call(u, "mvsr", f"{title} ({area})" if area else title,
+                          "Ministerstvo vnútra SR", u, note="termín overte"))
+    return calls
+
+
+def mksr():
+    year = date.today().year
+    found = yearly("mksr", lambda y: f"https://www.culture.gov.sk/sk/dotacie-{y}",
+                   (year + 1, year), r"\.pdf$", r"^\d\.\d ")
+    return [Call(u, "mksr", t, "Ministerstvo kultúry SR", u, note="termín overte")
+            for u, t in found if "dodatok" not in t]
+
+
+def fpu():
+    url = "https://www.fpu.sk/sk/vyzvy/"
+    found = links(fetch(url), url, r"/sk/vyzvy/vyzva-c-[\d-]+/$", r"^Výzva č", date.today().year)
+    return [Call(u, "fpu", f"Fond na podporu umenia: {t}", "Fond na podporu umenia", u, note="termín overte")
+            for u, t in dict(found).items()]
+
+
+SOURCES = {"itms": itms, "mfsr": mfsr, "envirofond": envirofond, "nsk": nsk,
+           "mirri": mirri, "mvsr": mvsr, "mksr": mksr, "fpu": fpu}

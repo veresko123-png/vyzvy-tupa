@@ -22,6 +22,10 @@ Na tomto počítači to robí úloha Windows `Vyzvy Tupa - obnova` denne o 9:00 
 
 Ostatné zdroje obnovuje GitHub sám každý deň.
 
+## Hodnotenie cez Claude
+
+Nové výzvy hodnotí `claude` z príkazového riadka pri behu `obnovit.ps1`. Musí byť prihlásený (`claude auth login`). Kým nie je, nové výzvy sú v časti „Zatiaľ neposúdené“.
+
 ## Nasadenie na GitHub
 
 1. Vytvorte verejný repozitár a nahrajte doň tento priečinok (bez `site/`).
@@ -32,6 +36,7 @@ Adresu stránky ukáže dokončený beh. Skript potom beží denne sám.
 
 ## Obmedzenia
 
-- Sledované zdroje: ITMS21+, Environmentálny fond, Ministerstvo financií (§ 2), Nitriansky samosprávny kraj.
+- Sledované zdroje: ITMS21+, Environmentálny fond, Ministerstvo financií (§ 2), Nitriansky samosprávny kraj, MIRRI, Ministerstvo vnútra, Ministerstvo kultúry, Fond na podporu umenia.
+- Nesledované (nedajú sa spoľahlivo čítať): Fond na podporu športu, Plán obnovy, Úrad vlády, nadácie.
 - Pri výzvach mimo eurofondov a ministerstva sa termín overuje na stránke výzvy.
 - GitHub vypne denné spúšťanie po 60 dňoch bez aktivity v repozitári; zapne sa znova v Actions.
