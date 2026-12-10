@@ -22,7 +22,7 @@ document.querySelectorAll(".filter button").forEach(b=>b.onclick=()=>{
 const t=b.dataset.show;
 document.querySelectorAll(".filter button").forEach(x=>x.setAttribute("aria-pressed",x===b));
 document.querySelectorAll(".card").forEach(c=>c.hidden=t!==""&&c.dataset.topic!==t);
-document.querySelectorAll("details").forEach(d=>d.open=t!==""||d.dataset.open==="1");
+document.querySelectorAll("details").forEach(d=>{d.hidden=!d.querySelector(".card:not([hidden])");d.open=t!==""||d.dataset.open==="1";});
 });
 """
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
