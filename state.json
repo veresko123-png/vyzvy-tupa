@@ -11,7 +11,49 @@
   "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/": "2026-12-10",
   "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/": "2026-12-10",
   "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/": "2026-12-10",
-  "https://www.unsk.sk/zobraz/obsah/86013": "2026-12-10"
+  "https://www.unsk.sk/zobraz/obsah/86013": "2026-12-10",
+  "PSK-UV-016-2026-DV-ESF+": "2026-12-10",
+  "PSK-UV-015-2026-DV-EFRR": "2026-12-10",
+  "PSK-SIEA-008-2025-DV-EFRR": "2026-12-10",
+  "PSK-SIEA-007-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-044-2026-DV-EFRR": "2026-12-10",
+  "PSK-MZP-042-2026-DV-EFRR": "2026-12-10",
+  "PSK-MZP-038-2025-DV-KF": "2026-12-10",
+  "PSK-MZP-034-2025-DV- KF": "2026-12-10",
+  "PSK-MZP-033-2025-DV-EFRR": "2026-12-10",
+  "PSK-MZP-028-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-023-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-022-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-021-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-020-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-019-2024-IUI-EFRR": "2026-12-10",
+  "PSK-MZP-018-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MZP-002-2023-DV-KF": "2026-12-10",
+  "PSK-MZP-001-2023-DV-EFRR": "2026-12-10",
+  "PSK-MZ-002-2024-IUI-EFRR": "2026-12-10",
+  "PSK-MSVVM-045-2026-DV-EFRR": "2026-12-10",
+  "PSK-MPSVR-075-2026-DV-EFRR": "2026-12-10",
+  "PSK-MPSVR-065-2025-DV-EFRR": "2026-12-10",
+  "PSK-MPSVR-053-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-986-2026-TP-EFRR": "2026-12-10",
+  "PSK-MIRRI-972-2025-TP-EFRR": "2026-12-10",
+  "PSK-MIRRI-923-2024-TP-EFRR": "2026-12-10",
+  "PSK-MIRRI-619-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-613-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-032-2026-DV-EFRR": "2026-12-10",
+  "PSK-MIRRI-030-2026-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-020-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-015-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-014-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-013-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-010-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-009-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MIRRI-008-2024-ITI-EFRR": "2026-12-10",
+  "PSK-MH-013-2026-DV-EFRR": "2026-12-10",
+  "PSK-MD-002-2024-ITI-EFRR": "2026-12-10",
+  "PRH-MPRV-006-2026-DV-ENRAF": "2026-12-10",
+  "PRH-MPRV-005-2026-DV-ENRAF": "2026-12-10",
+  "PRH-MPRV-004-2025-DV-ENRAF": "2026-12-10"
  },
  "calls": {
   "mfsr": [
@@ -139,12 +181,429 @@
     "support": "",
     "note": "oprávnenosť overte"
    }
+  ],
+  "itms": [
+   {
+    "id": "PSK-UV-016-2026-DV-ESF+",
+    "source": "itms",
+    "title": "Miestne občianske a podporné služby",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3793",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-UV-015-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Dostupné bývanie v obciach z Atlasu rómskych komunít",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3794",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-SIEA-008-2025-DV-EFRR",
+    "source": "itms",
+    "title": "Výzva na podporu energetickej efektívnosti a využívania OZE v podnikoch",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3564",
+    "deadline": "2026-12-18",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-SIEA-007-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na podporu energetickej efektívnosti a využívania OZE vo verejných budovách",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3633",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-044-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Centrá opätovného použitia",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3816",
+    "deadline": "2027-02-26",
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-042-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Realizácia schválených dokumentov ochrany prírody a krajiny, resp. iných schválených dokumentov manažmentu osobitne chránených častí prírody a krajiny (štátna pomoc)",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3791",
+    "deadline": "2026-12-31",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MZP-038-2025-DV-KF",
+    "source": "itms",
+    "title": "Revitalizácia vodných tokov vrátane zabezpečenia ich spojitosti",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3724",
+    "deadline": "2026-12-31",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MZP-034-2025-DV- KF",
+    "source": "itms",
+    "title": "Znižovanie emisií zo stacionárnych zdrojov znečisťovania ovzdušia",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3688",
+    "deadline": "2026-12-31",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MZP-033-2025-DV-EFRR",
+    "source": "itms",
+    "title": "Znižovanie emisií zo stacionárnych zdrojov znečisťovania ovzdušia",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3691",
+    "deadline": "2026-12-31",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MZP-028-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Podpora prípravy odpadov na opätovné použitie a recyklácie odpadov v rámci integrovaných územných investícií",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3577",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-023-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Triedený zber komunálnych odpadov v rámci integrovaných územných investícií",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3535",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-022-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Podpora biologickej a krajinnej diverzity a kvality ekosystémových služieb prostredníctvom udržovania a budovania zelenej a modrej infraštruktúry",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3537",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-021-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Vodozádržné opatrenia na adaptáciu na zmenu klímy v sídlach a krajine a/alebo ochranu pred povodňami (mimo vodných tokov)",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3539",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-020-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Obnova verejnej stokovej siete, čistiarní odpadových vôd a verejných vodovodov v aglomeráciách nad 2000 EO",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3541",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-019-2024-IUI-EFRR",
+    "source": "itms",
+    "title": "Výstavba stokovej siete, čistiarní odpadových vôd, decentralizovaných systémov nakladania s komunálnymi odpadovými vodami a vodovodov v aglomeráciách do 2 000 EO mimo dobiehajúcich regiónov",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3536",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-018-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Podpora nákupu kompostérov na predchádzanie vzniku odpadov",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3528",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MZP-002-2023-DV-KF",
+    "source": "itms",
+    "title": "Výstavba stokovej siete, čistiarní odpadových vôd, decentralizovaných systémov nakladania s komunálnymi odpadovými vodami a vodovodov",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=2839",
+    "deadline": "2027-02-01",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MZP-001-2023-DV-EFRR",
+    "source": "itms",
+    "title": "Výstavba stokovej siete, čistiarní odpadových vôd, decentralizovaných systémov nakladania s komunálnymi odpadovými vodami a vodovodov",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=2848",
+    "deadline": "2027-02-01",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MZ-002-2024-IUI-EFRR",
+    "source": "itms",
+    "title": "Doplnenie siete centier integrovanej zdravotnej starostlivosti za účelom transformácie poskytovania ambulantnej zdravotnej starostlivosti na komunitnej úrovni v rámci integrovaných územných investícií",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3328",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MSVVM-045-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Podpora rozvoja zručností prostredníctvom profesijných kvalifikácií a mikroosvedčení v odvetviach platformy STEP",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3790",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MPSVR-075-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Výstavba, rekonštrukcia a obnova zariadení starostlivosti o deti do 3 rokov",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3838",
+    "deadline": "2027-03-01",
+    "support": "podpora najviac 92 %",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MPSVR-065-2025-DV-EFRR",
+    "source": "itms",
+    "title": "Podpora deinštitucionalizácie centier pre deti a rodiny",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3714",
+    "deadline": null,
+    "support": "podpora najviac 92 %",
+    "note": ""
+   },
+   {
+    "id": "PSK-MPSVR-053-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Budovanie sociálnej infraštruktúry",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3642",
+    "deadline": null,
+    "support": "podpora najviac 92 %",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-986-2026-TP-EFRR",
+    "source": "itms",
+    "title": "Financovanie projektov technickej pomoci oprávneného prijímateľa –mesto územia UMR Prešov - 2",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3766",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-972-2025-TP-EFRR",
+    "source": "itms",
+    "title": "Financovanie projektov technickej pomoci oprávnených prijímateľov – mestá území udržateľného mestského rozvoja - 2",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3731",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-923-2024-TP-EFRR",
+    "source": "itms",
+    "title": "Financovanie projektov technickej pomoci oprávnených prijímateľov – mestá území udržateľného mestského rozvoja",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3211",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-619-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Podpora rozvoja tvorby, spracovania, využívania a prepájania dát v rámci verejnej správy pre inteligentné rozhodovanie, plánovanie a správu",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3424",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-613-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Podpora medzisektorových inovačných partnerstiev prostredníctvom integrovaných územných investícií",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3080",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-032-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Výstavba a modernizácia miestnych komunikácií v obciach do 1 000 obyvateľov (vrátane)",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3826",
+    "deadline": "2027-02-28",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PSK-MIRRI-030-2026-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na posilnenie vodnej odolnosti územia a podporu infraštruktúry v oblasti nakladania s komunálnymi odpadovými vodami v aglomeráciách do 2000 EO a zabezpečenia prístupu k pitnej vode v obciach do 2 000 EO v dobiehajúcich regiónoch (skrátený názov)",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3811",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-020-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na predkladanie žiadostí o nenávratný finančný príspevok na podporu budovania administratívnych a analyticko-strategických kapacít pôsobiacich v komunite",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3631",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-015-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na investície do regionálnej a miestnej infraštruktúry pre pohybové aktivity a cykloturistiku",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3550",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-014-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na predkladanie žiadostí o poskytnutie nenávratného finančného príspevku na investície do kultúry, prírodného dedičstva a cestovného ruchu",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3547",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-013-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na predkladanie žiadostí o nenávratný finančný príspevok na podporu cyklodopravy",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3544",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-010-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na predkladanie žiadostí o nenávratný finančný príspevok na podporu rozvoja regionálneho školstva",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3357",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-009-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na odstraňovanie kľúčových úzkych miest na cestnej infraštruktúre, zlepšenie regionálnej mobility a modernizácia miestnych komunikácií",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3326",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MIRRI-008-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Výzva na podporu rozvoja prvkov zelenej a modrej infraštruktúry v obciach a mestách",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=2958",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MH-013-2026-DV-EFRR",
+    "source": "itms",
+    "title": "Výzva zameraná na podporu projektov priemyselného výskumu a experimentálneho vývoja realizovaných v rámci Platformy strategických technológií pre Európu (platforma STEP)",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3807",
+    "deadline": "2027-01-15",
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PSK-MD-002-2024-ITI-EFRR",
+    "source": "itms",
+    "title": "Podpora rozvoja udržateľnej mobility mimo BSK",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3304",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   },
+   {
+    "id": "PRH-MPRV-006-2026-DV-ENRAF",
+    "source": "itms",
+    "title": "Podpora spracovania rýb",
+    "provider": "Riadiaci orgán Program Rybné hospodárstvo SR (2021-2027)",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3849",
+    "deadline": "2026-12-31",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PRH-MPRV-005-2026-DV-ENRAF",
+    "source": "itms",
+    "title": "Znižovanie environmentálnej stopy akvakultúry na životné prostredie, zmiernenie následkov vyvolaných klimatickou zmenou a zavádzanie inovatívnych metód v sektore akvakultúry vrátane podpory vedy a výskumu",
+    "provider": "Riadiaci orgán Program Rybné hospodárstvo SR (2021-2027)",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3801",
+    "deadline": "2026-12-31",
+    "support": "",
+    "note": "uzávierka najbližšieho kola"
+   },
+   {
+    "id": "PRH-MPRV-004-2025-DV-ENRAF",
+    "source": "itms",
+    "title": "Zlepšovanie pracovných podmienok zamestnancov a neproduktívne investície",
+    "provider": "Riadiaci orgán Program Rybné hospodárstvo SR (2021-2027)",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3712",
+    "deadline": null,
+    "support": "",
+    "note": ""
+   }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 1,
-   "date": "2026-12-10"
-  }
- }
+ "fail": {}
 }
