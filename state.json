@@ -1,0 +1,150 @@
+{
+ "start": "2026-12-10",
+ "seen": {
+  "https://envirofond.sk/oblast-i-2026/": "2026-12-10",
+  "https://envirofond.sk/program-obnovy-dediny-2026/": "2026-12-10",
+  "https://envirofond.sk/vody-vyzva-c-b1-2026/": "2026-12-10",
+  "https://envirofond.sk/zvysovanie-energetickej-ucinnosti-l-2026/": "2026-12-10",
+  "https://envirofond.sk/odpady-2026/": "2026-12-10",
+  "https://envirofond.sk/environmentalna-vychova-vzdelavanie-a-propagacia-2026/": "2026-12-10",
+  "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/": "2026-12-10",
+  "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/": "2026-12-10",
+  "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/": "2026-12-10",
+  "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/": "2026-12-10",
+  "https://www.unsk.sk/zobraz/obsah/86013": "2026-12-10"
+ },
+ "calls": {
+  "mfsr": [
+   {
+    "id": "MFSR-2/2026",
+    "source": "mfsr",
+    "title": "Dotácia na individuálne potreby obcí, výzva 2/2026",
+    "provider": "Ministerstvo financií SR",
+    "url": "https://www.mfsr.sk/sk/financie/dotacie/moznosti-podpory/na-zaklade-vyzvy-poskytnutie-dotacie/-2-dotacia-individualne-potreby-obci/",
+    "deadline": "2026-03-31",
+    "support": "spoluúčasť 5 %",
+    "note": ""
+   }
+  ],
+  "envirofond": [
+   {
+    "id": "https://envirofond.sk/oblast-i-2026/",
+    "source": "envirofond",
+    "title": "Klimaticky priaznivá infraštruktúra (I)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/oblast-i-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/program-obnovy-dediny-2026/",
+    "source": "envirofond",
+    "title": "Program obnovy dediny (POD)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/program-obnovy-dediny-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/vody-vyzva-c-b1-2026/",
+    "source": "envirofond",
+    "title": "Vody – Výzva (B)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/vody-vyzva-c-b1-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/zvysovanie-energetickej-ucinnosti-l-2026/",
+    "source": "envirofond",
+    "title": "Zvyšovanie energetickej účinnosti budov (L)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/zvysovanie-energetickej-ucinnosti-l-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/odpady-2026/",
+    "source": "envirofond",
+    "title": "Odpady (C)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/odpady-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/environmentalna-vychova-vzdelavanie-a-propagacia-2026/",
+    "source": "envirofond",
+    "title": "Environmentálna výchova, vzdelávanie a propagácia (E)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/environmentalna-vychova-vzdelavanie-a-propagacia-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/",
+    "source": "envirofond",
+    "title": "Výzva MoF – 8/2026 – Energetická efektívnosť v podnikoch",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/",
+    "source": "envirofond",
+    "title": "Výzva MoF – 7/2026 – Športové haly s ľadovou plochou",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/",
+    "source": "envirofond",
+    "title": "Výzva MoF – 6/2026 – Zvyšovanie energetickej hospodárnosti existujúcich verejných budov",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   },
+   {
+    "id": "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/",
+    "source": "envirofond",
+    "title": "Výzva MoF – 5/2026 (Hybridná)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   }
+  ],
+  "nsk": [
+   {
+    "id": "https://www.unsk.sk/zobraz/obsah/86013",
+    "source": "nsk",
+    "title": "Výzva na podávanie žiadostí o poskytnutie finančného príspevku na vykonávanie opatrení sociálnoprávnej ochrany detí a sociálnej kurately na predchádzanie vzniku krízových situácií v rodine a na obmedzenie a odstraňovanie negatívnych vplyvov na rok 2027",
+    "provider": "Nitriansky samosprávny kraj",
+    "url": "https://www.unsk.sk/zobraz/obsah/86013",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte"
+   }
+  ]
+ },
+ "fail": {
+  "itms": {
+   "count": 1,
+   "date": "2026-12-10"
+  }
+ }
+}
