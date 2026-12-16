@@ -70,7 +70,8 @@
   "https://www.fpu.sk/sk/vyzvy/vyzva-c-2-2027/": "2026-12-10",
   "https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/": "2026-12-10",
   "https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/": "2026-12-10",
-  "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/": "2026-12-10"
+  "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/": "2026-12-10",
+  "PSK-MSVVM-025-2024-DV-EFRR": "2026-12-16"
  },
  "calls": {
   "mfsr": [
@@ -431,6 +432,17 @@
     "support": "",
     "note": "",
     "about": "Cieľom výzvy je podpora rozvoja ľudských zdrojov v súlade s potrebami odvetví platformy STEP2 - digitálne technológie a špičkové technologické inovácie, čisté technológie efektívne využívajúce zdroje, biotechnológie a obranné technológie. Tento cieľ bude napĺňaný prostredníctvom tvorby a realizácie vzdelávacích programov zameraných na získanie mikroosvedčenia a/alebo profesijnej kvalifikácie. Podporené budú najmä flexibilné, krátkodobé formy vzdelávania, ktoré umožnia účastníkom získať, doplniť, rozšíriť alebo prehĺbiť odborné zručnosti a vedomosti nevyhnutné pre vývoj a/alebo výrobu kritických technológií v odvetviach platformy STEP. Výzva prispeje k zvyšovaniu úrovne zručností / kvalifikác Oprávnenými žiadateľmi sú: vysoké školy podľa § 2 ods. 2 písm. a), b) a c) zákona č. 131/2002 Z. z. o vysokých školách a o zmene a doplnení niektorých zákonov ako vzdelávacie inštitúcie v systéme celoživotného vzdelávania v zmysle § 4 ods. 1 písm. a) zákona č. 292/2024 Z. z. vzdelávacie inštitúcie v systéme celoživotného vzdelávania v zmysle § 4 ods. 1 zákona č. 292/2024 Z. z. okrem vysok ých škôl Podmienkou oprávnenosti žiadateľa je, aby organizácia v deň predloženia žiadosti o NFP (t. j. deň doručenia podpísanej žiadosti o NFP osobou oprávnenou konať v mene žiadateľa do elektronickej schránky poskytovateľa ) bola zapísaná v registri certifikovaných vzdelávacích inštitúcií podľa § 10 zákona Žiadateľ nesmie byť evidovaný v EDES ako vylúčená osoba alebo subjekt v zmysle čl. 137 nariadenia 2024/2509 . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy Spôsob overenia: Údaje v EDES a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti: Do skončenia konania o žiadosti o NFP. Voči žiadateľovi nesmie byť vyhlásený konkurz ani povolená reštrukturaliz ácia a nesmie byť v likvidácii. Zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa predstavuje nesplnenie predmetnej podmienky. Podmienka sa nevzťahuje na subjekty podľa § 2 zákona č. 7/20 0 5 Z. z. o konkurze a reštrukturalizácii a o zmene a doplnení niektorých zákonov . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy Spôsob overenia: Ú daje v Registri predinsolvenčných , likvidačných a insolvenčných konaní https://replik.justice.sk/ru-verejnost-web/ . Ukončenie uplatniteľnosti: Až do skončenia doby udržateľnosti projektu - v zmysle čl. Žiadateľ ne smie mať právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia právnickej osoby , trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa osobitného predpisu . Podmienka sa vzťahuje aj na žiadateľa, na ktorého prešla trestná zodpovednosť po zrušení právnickej osoby podľa § 7 zákona č. 91/2016 Z. z. Podmienka sa nevzťahuje na tie právnické osoby, ktoré sú vymedzené v § 5 zákona č. 91/2016 Z. z . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy Spôsob overenia: Ú daje evidované v informačných systé Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku , ani vedený iný výkon rozhodnutia podľa osobitných predpisov, predmetom ktorého je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 2 000 EUR. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej žiadosti o NFP. V prípade, ak celková súhrnná výška vymáhaného nároku za všetky exekú"
+   },
+   {
+    "id": "PSK-MSVVM-025-2024-DV-EFRR",
+    "source": "itms",
+    "title": "Zvyšovanie kvality a dostupnosti poskytovanej starostlivosti v systéme poradenstva a prevencie prostredníctvom podpory terapeutických miestností",
+    "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
+    "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3636",
+    "deadline": null,
+    "support": "",
+    "note": "",
+    "about": "Oprávnenými žiadateľmi sú: zariadenia poradenstva a prevencie (ďalej len „ZPP“) v zmysle § 130 zákona č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov. Oprávneným žiadateľom je zariadenie poradenstva a prevencie zaradené do Siete škôl a školských zariadení SR . Z ariadenie nesmie byť financované prevažne zo súkromných zdrojov, t. j. súkromné zdroje nepredstavujú 50 % a viac. Podmienka, že ZPP nesmie byť financované prevažne zo súkromných zdrojov sa netýka cirkevných a súkromných ZPP. Forma preukázania zo strany žiadateľa : informácie v časti 1 žiadosti o NFP, bez osobitnej prílohy Poznámka: V prípade, ak je osoba konajúca v mene oprávneného žia Žiadateľ nesmie byť evidovaný v Systéme včasného odhaľovania rizika a vylúčenia (EDES) ako vylúčená osoba alebo subjekt (v zmysle čl. 137 nariadenia č. 2024/2509 ) . Forma preukázania zo strany žiadateľa: bez osobitnej prílohy. Spôsob overenia: Údaje v Systéme včasného odhaľovania rizika a vylúčenia (EDES) a to v jeho neverejnej časti dostupnej na webovom sídle https://ec.europa.eu/budget/edes/index_en.cfm . Ukončenie uplatniteľnosti: Až d o skončenia doby udržateľnosti projektu – v zmysle čl. 65 NSU . Voči žiadateľovi nesmie byť vedené konkurzné konanie, reštrukturalizačné konanie, nie je v konkurze ani v reštrukturalizácii a nie je v likvidácii . Zastavenie konkurzného konania pre nedostatok majetku žiadateľa alebo zrušenie konkurzu pre nedostatok majetku žiadateľa predstavuje nesplnenie predmetnej podmienky. Podmienka sa nevzťahuje na subjekty podľa § 2 zákona č. 7/2005 Z. z. Forma preukázania zo strany žiadateľa: bez osobitnej prílohy. Spôsob overenia: ITMS21+, ktorý je integrovaný s informačným systémom Registra úpadcov, resp. – Register úpadcov, Register a identifikátor právnických osôb, podnikateľov a orgánov verejnej moci. V prípade nefunkčnosti integrácia ITMS21+ overenie priamo v Podmienka, že žiadateľ, ktorým je právnická osoba, nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia PO, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu činnosti vo verejnom obstarávaní Žiadateľ nemá právoplatným rozsudkom uložený trest zákazu prijímať dotácie alebo subvencie, trest zrušenia PO, trest zákazu prijímať pomoc a podporu poskytovanú z fondov EÚ, trest zákazu činnosti v súlade so zameraním projektu a podmienkami výzvy alebo trest zákazu účasti vo verejnom obstarávaní podľa osobitného predpisu . Podmienka sa vzťahuje aj na žiadat Voči žiadateľovi nesmie byť vykonávaná exekúcia podľa Exekučného poriadku , ani vedený iný výkon rozhodnutia podľa osobitných predpisov, predmetom ktorého je nútený výkon povinnosti zaplatiť peňažnú sumu vo výške vymáhaného nároku, vrátane všetkých trov súvisiacich s výkonom rozhodnutia za všetky takto vykonávané exekúcie alebo iné výkony rozhodnutia vyššej ako 2 000 EUR. Voči žiadateľovi tiež nesmie byť vedený výkon rozhodnutia na plnenie inej povinnosti, ktorá nespočíva v zaplatení peňažnej sumy, pokiaľ táto nepeňažná povinnosť akokoľvek priamo alebo nepriamo súvisí s projektom, ktorý je predmetom podanej žiadosti o NFP. V prípade, ak celková súhrnná výška vymáhaného nároku za všetky exekú"
    },
    {
     "id": "PSK-MPSVR-075-2026-DV-EFRR",
@@ -860,12 +872,7 @@
    }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 2,
-   "date": "2026-12-16"
-  }
- },
+ "fail": {},
  "ratings": {
   "https://envirofond.sk/vody-vyzva-c-b1-2026/": {
    "group": "mozno",
@@ -1216,6 +1223,11 @@
    "group": "ano",
    "topic": "Cesty a verejný priestor",
    "why": "Program obnovy dediny je priamo určený malým vidieckym obciam na obnovu verejných priestorov."
+  },
+  "PSK-MSVVM-025-2024-DV-EFRR": {
+   "group": "nie",
+   "topic": "Školstvo",
+   "why": "Žiadateľom musí byť zariadenie poradenstva a prevencie, nie obec."
   }
  }
 }
