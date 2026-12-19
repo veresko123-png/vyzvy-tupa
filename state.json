@@ -241,7 +241,7 @@
     "title": "Výzva na podporu energetickej efektívnosti a využívania OZE v podnikoch",
     "provider": "Riadiaci orgán PSK - Ministerstvo investícií, regionálneho rozvoja a informatizácie SR",
     "url": "https://portal.itms21.sk/vyhlasena-vyzva/?id=3564",
-    "deadline": "2026-12-18",
+    "deadline": "2026-12-31",
     "support": "",
     "note": "uzávierka najbližšieho kola",
     "about": "Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy. Konkrétny popis PPP je uvedený v dokumente výzvy."
@@ -861,12 +861,7 @@
    }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 2,
-   "date": "2026-12-19"
-  }
- },
+ "fail": {},
  "ratings": {
   "https://envirofond.sk/vody-vyzva-c-b1-2026/": {
    "group": "mozno",
