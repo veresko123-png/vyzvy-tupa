@@ -91,6 +91,17 @@
    {
     "id": "https://envirofond.sk/oblast-i-2026/",
     "source": "envirofond",
+    "title": "Vody – Výzva (B)",
+    "provider": "Environmentálny fond",
+    "url": "https://envirofond.sk/oblast-i-2026/",
+    "deadline": null,
+    "support": "",
+    "note": "oprávnenosť overte",
+    "about": ""
+   },
+   {
+    "id": "https://envirofond.sk/oblast-i-2026/",
+    "source": "envirofond",
     "title": "Klimaticky priaznivá infraštruktúra (I)",
     "provider": "Environmentálny fond",
     "url": "https://envirofond.sk/oblast-i-2026/",
@@ -863,12 +874,12 @@
  },
  "fail": {
   "itms": {
-   "count": 1,
-   "date": "2026-12-22"
+   "count": 2,
+   "date": "2026-12-23"
   },
   "mfsr": {
-   "count": 1,
-   "date": "2026-12-22"
+   "count": 2,
+   "date": "2026-12-23"
   }
  },
  "ratings": {
