@@ -71,7 +71,8 @@
   "https://www.fpu.sk/sk/vyzvy/vyzva-c-3-2027/": "2026-12-10",
   "https://www.fpu.sk/sk/vyzvy/vyzva-c-4-2027/": "2026-12-10",
   "https://www.fpu.sk/sk/vyzvy/vyzva-c-5-2027/": "2026-12-10",
-  "PSK-MSVVM-025-2024-DV-EFRR": "2026-12-16"
+  "PSK-MSVVM-025-2024-DV-EFRR": "2026-12-16",
+  "https://envirofond.sk/vody-vyzva-c-b1-2027/": "2026-12-29"
  },
  "calls": {
   "mfsr": [
@@ -89,11 +90,11 @@
   ],
   "envirofond": [
    {
-    "id": "https://envirofond.sk/oblast-i-2026/",
+    "id": "https://envirofond.sk/vody-vyzva-c-b1-2027/",
     "source": "envirofond",
     "title": "Vody – Výzva (B)",
     "provider": "Environmentálny fond",
-    "url": "https://envirofond.sk/oblast-i-2026/",
+    "url": "https://envirofond.sk/vody-vyzva-c-b1-2027/",
     "deadline": null,
     "support": "",
     "note": "oprávnenosť overte",
@@ -872,16 +873,7 @@
    }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 1,
-   "date": "2026-12-28"
-  },
-  "mfsr": {
-   "count": 1,
-   "date": "2026-12-28"
-  }
- },
+ "fail": {},
  "ratings": {
   "https://envirofond.sk/vody-vyzva-c-b1-2026/": {
    "group": "mozno",
@@ -1237,6 +1229,11 @@
    "group": "nie",
    "topic": "Školstvo",
    "why": "Žiadateľom musí byť zariadenie poradenstva a prevencie, nie obec."
+  },
+  "https://envirofond.sk/vody-vyzva-c-b1-2027/": {
+   "group": "ano",
+   "topic": "Voda a odpady",
+   "why": "Obec môže žiadať o dotáciu na ochranu a využívanie vôd ako oprávnený žiadateľ."
   }
  }
 }
