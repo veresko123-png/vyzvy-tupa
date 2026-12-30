@@ -873,24 +873,7 @@
    }
   ]
  },
- "fail": {
-  "itms": {
-   "count": 2,
-   "date": "2026-12-30"
-  },
-  "mfsr": {
-   "count": 2,
-   "date": "2026-12-30"
-  },
-  "mirri": {
-   "count": 1,
-   "date": "2026-12-30"
-  },
-  "mksr": {
-   "count": 1,
-   "date": "2026-12-30"
-  }
- },
+ "fail": {},
  "ratings": {
   "https://envirofond.sk/vody-vyzva-c-b1-2026/": {
    "group": "mozno",
