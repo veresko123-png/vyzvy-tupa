@@ -165,50 +165,6 @@
     "support": "",
     "note": "oprávnenosť overte",
     "about": ""
-   },
-   {
-    "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/",
-    "source": "envirofond",
-    "title": "Výzva MoF – 8/2026 – Energetická efektívnosť v podnikoch",
-    "provider": "Environmentálny fond",
-    "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-8-2026-ee-v-podnikoch/",
-    "deadline": null,
-    "support": "",
-    "note": "oprávnenosť overte",
-    "about": ""
-   },
-   {
-    "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/",
-    "source": "envirofond",
-    "title": "Výzva MoF – 7/2026 – Športové haly s ľadovou plochou",
-    "provider": "Environmentálny fond",
-    "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-7-2026/",
-    "deadline": null,
-    "support": "",
-    "note": "oprávnenosť overte",
-    "about": ""
-   },
-   {
-    "id": "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/",
-    "source": "envirofond",
-    "title": "Výzva MoF – 6/2026 – Zvyšovanie energetickej hospodárnosti existujúcich verejných budov",
-    "provider": "Environmentálny fond",
-    "url": "https://envirofond.sk/modernizacny-fond-vyzva-mof-6-2026/",
-    "deadline": null,
-    "support": "",
-    "note": "oprávnenosť overte",
-    "about": ""
-   },
-   {
-    "id": "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/",
-    "source": "envirofond",
-    "title": "Výzva MoF – 5/2026 (Hybridná)",
-    "provider": "Environmentálny fond",
-    "url": "https://envirofond.sk/vyzva-mof-3-2025-od-2-hodnotiaceho-kola-vyroba-energie-z-oze/",
-    "deadline": null,
-    "support": "",
-    "note": "oprávnenosť overte",
-    "about": ""
    }
   ],
   "nsk": [
@@ -734,17 +690,6 @@
     "support": "",
     "note": "termín overte",
     "about": ""
-   },
-   {
-    "id": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf",
-    "source": "mvsr",
-    "title": "Výzva č. IV 2026 - Inštitút samosprávy",
-    "provider": "Ministerstvo vnútra SR",
-    "url": "https://www.minv.sk/swift_data/source/mvsr/orf_se_mv_sr/dotacie/vyzvy_2026/vyzva.rtf",
-    "deadline": null,
-    "support": "",
-    "note": "termín overte",
-    "about": ""
    }
   ],
   "mksr": [
@@ -875,12 +820,16 @@
  },
  "fail": {
   "itms": {
-   "count": 1,
-   "date": "2026-12-31"
+   "count": 2,
+   "date": "2027-01-01"
   },
   "mfsr": {
+   "count": 2,
+   "date": "2027-01-01"
+  },
+  "mirri": {
    "count": 1,
-   "date": "2026-12-31"
+   "date": "2027-01-01"
   }
  },
  "ratings": {
