@@ -820,16 +820,8 @@
  },
  "fail": {
   "mirri": {
-   "count": 1,
-   "date": "2027-01-01"
-  },
-  "itms": {
-   "count": 1,
-   "date": "2027-01-01"
-  },
-  "mfsr": {
-   "count": 1,
-   "date": "2027-01-01"
+   "count": 2,
+   "date": "2027-01-02"
   }
  },
  "ratings": {
