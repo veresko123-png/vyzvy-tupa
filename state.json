@@ -822,6 +822,18 @@
   "mirri": {
    "count": 2,
    "date": "2027-01-02"
+  },
+  "itms": {
+   "count": 1,
+   "date": "2027-01-02"
+  },
+  "mfsr": {
+   "count": 1,
+   "date": "2027-01-02"
+  },
+  "mvsr": {
+   "count": 1,
+   "date": "2027-01-02"
   }
  },
  "ratings": {
